@@ -6,7 +6,7 @@ Bron van waarheid: de Google Sheet "Tuinapp". De app (`index.html`) leest en sch
 
 ## Algemeen
 
-- **Eén rij per record.** De meeste tabbladen beginnen met `locatie` (`achtertuin` of `moestuin`) en `id`.
+- **Eén rij per record.** De meeste tabbladen beginnen met `locatie` (`achtertuin`, `voortuin` of `moestuin`) en `id`.
 - **Lijsten** in een cel scheid je met komma's (`A, B, S`). Uitzonderingen: `Fotos.urls` (spaties) en `Plekken.plantplek_en_mest` (` • `).
 - **Maanden** schrijf je als tekst: `feb`, `mrt-apr`, `mrt, sep`, `dec-jan`. Elk deel is één venster.
 - **Ja/nee**-velden: `ja` of leeg.

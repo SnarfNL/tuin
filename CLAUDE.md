@@ -1,9 +1,9 @@
 # Afspraken voor Claude in deze repo
 
-Deze repo bevat de Tuinapp en de plannen van twee tuinen: de achtertuin (`tuinplan/`) en de moestuin (`moestuin/`). Er werken drie Claude-projecten mee:
+Deze repo bevat de Tuinapp en de plannen van de tuinen: de achtertuin (`tuinplan/`), de voortuin en de moestuin (`moestuin/`). Er werken drie Claude-projecten mee:
 
 - **Tuin app** bouwt en onderhoudt de app en de afgeleide data.
-- **Tuin** beslist over de achtertuin.
+- **Tuin** beslist over de achtertuin en de voortuin.
 - **Moestuin** beslist over de moestuin.
 
 ## Taal en werkwijze
@@ -41,7 +41,7 @@ Deze repo bevat de Tuinapp en de plannen van twee tuinen: de achtertuin (`tuinpl
 
 1. **Plannen:** alleen het project Tuin wijzigt `tuinplan/`; alleen het project Moestuin wijzigt `moestuin/`.
 2. **Sheet, per locatie:**
-   - het project Tuin wijzigt de rijen met locatie `achtertuin`;
+   - het project Tuin wijzigt de rijen met locatie `achtertuin` en `voortuin`;
    - het project Moestuin wijzigt de rijen met locatie `moestuin`;
    - het project Tuin app wijzigt de tabbladen *Locaties*, *Acties*, *Instellingen*, *Controle* en *Leesmij*.
    - *Stand* en *Voortgang* schrijft de app. Kas en zijn vrouw mogen alles wijzigen.
