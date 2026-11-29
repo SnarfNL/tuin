@@ -6,7 +6,9 @@ Vijf zones · Drie thema's · Vier seizoenen · Vogels & Bijen
 
 **Bijgewerkt 25 november 2026:** de bollen gaan naar najaar 2027 (het vriest al, te laat voor 2026); de druif staat niet in onze tuin maar groeit van het erf van de buren door de schutting; de kabelbuis vervalt (er ligt al een elektrakabel naar het terras bij de kas); de waterhardheid is bekend (7,7 °dH, zacht); de keuze welke soorten in de volle zones komen, maken de eigenaars zelf bij het kopen van de planten.
 
-**Vervallen (25 november 2026):** de klimroos *Rosa* 'New Dawn' (zone B) en het vergeet-mij-nietje (*Myosotis*, zone D) zijn uit het plan gehaald; in de Sheet staan ze op vervallen. De bermzegge (*Carex divulsa*) staat nu nergens gepland, maar krijgt waarschijnlijk nog een plek. De plantenlijst telt nu 48 soorten. De plantplek en mest per zone zijn hierop bijgewerkt.
+**Bijgewerkt 29 november 2026:** de wijnvaten in de achtertuin zijn toegevoegd: een half wijnvat met Servisch klokje (*Campanula poscharskyana*), een half wijnvat met munt en twee hoge wijnvaten met de bermzegges in een emmer (zie *Wijnvaten*).
+
+**Vervallen (25 november 2026):** de klimroos *Rosa* 'New Dawn' (zone B) en het vergeet-mij-nietje (*Myosotis*, zone D) zijn uit het plan gehaald; in de Sheet staan ze op vervallen. De bermzegge (*Carex divulsa*) staat sinds 29 november 2026 in twee emmers in de hoge wijnvaten (zie *Wijnvaten*). De plantenlijst telt nu 48 soorten. De plantplek en mest per zone zijn hierop bijgewerkt.
 
 **Levensduur:** ⏳ = verwachte levensduur korter dan 3 jaar (eenjarig of tweejarig; blijft in het plan, zaait zich meestal uit of moet worden herzaaid) · ⏱ = kortlevend, ongeveer 2–4 jaar (grensgeval; op klei vaak korter, vervang of deel tijdig). Besluit 18 oktober 2026: de ⏳-soorten in zone D (Centaurea en de tweejarigen) blijven; eenjarigen worden herzaaid en tweejarigen mogen uitzaaien. De ⏱-soorten blijven ook; in jaar 3–4 worden ze gecontroleerd en zo nodig gedeeld of bijgeplant.
 
@@ -18,7 +20,7 @@ Vijf zones · Drie thema's · Vier seizoenen · Vogels & Bijen
 
 **Tuinkas:** de glazen achthoek op de plattegrond is een tuinkas en blijft staan (besloten 18 oktober 2026). Het houten frame vervalt. De tuinkas hoort bij de achtertuin en dus bij dit plan. Planten die in de tuinkas worden opgekweekt of staan, mogen wel naar de moestuin worden verplaatst (besloten 24 november 2026). Wat er daarna in de moestuin met die planten gebeurt, valt onder het moestuinplan. De planten in de tuinkas komen in potten, niet in de volle grond (besloten 25 november 2026); er is nog geen teeltplanning.
 
-**Grassen:** alle grassen blijven maximaal 60 cm hoog, inclusief pluimen (besloten 18 oktober 2026). In D komt *Pennisetum alopecuroides* 'Little Bunny' (±40–45 cm); de bermzegge (*Carex divulsa*, stond in A en B) krijgt waarschijnlijk nog een plek; welke plek is nog te kiezen (25 november 2026). *Stipa* en *Stipa gigantea* vervallen (zie de reservelijst). *Briza media* (hartjesgras) is definitief vervallen (besloten 22 oktober 2026) en komt niet op de reservelijst.
+**Grassen:** alle grassen blijven maximaal 60 cm hoog, inclusief pluimen (besloten 18 oktober 2026). In D komt *Pennisetum alopecuroides* 'Little Bunny' (±40–45 cm); de bermzegge (*Carex divulsa*, stond in A en B) staat sinds 29 november 2026 in twee emmers in de hoge wijnvaten (zie *Wijnvaten*). *Stipa* en *Stipa gigantea* vervallen (zie de reservelijst). *Briza media* (hartjesgras) is definitief vervallen (besloten 22 oktober 2026) en komt niet op de reservelijst.
 
 **Zonlicht:** volle zon = ongeveer 6 uur of meer directe zon per dag in het groeiseizoen; halfschaduw (in dit plan ook "half-zon") = ongeveer 3–6 uur, vaak ochtend- of avondzon of gefilterd licht; schaduw = minder dan ongeveer 3 uur. Aanname 18 oktober 2026: alleen de tuinkas en zone D hebben meer dan 6 uur zon. De zones A, B en C zitten dan op 3–6 uur (halfschaduw) en zone S op minder dan 3 uur (schaduw, bevestigd 18 oktober). Zone C is daarom aangepast van volle zon naar halfschaduw. De uren moeten in het groeiseizoen worden gemeten.
 
@@ -224,6 +226,25 @@ Besloten 22 oktober 2026: de pH van de plantplek wordt zelf op de juiste waarde 
 
 Bronnen: [Cropaia – How to lower soil pH](https://cropaia.com/blog/how-to-lower-soil-ph/), [Univ. of Tennessee – Desired pH range list](https://plantsciences.tennessee.edu/wp-content/uploads/sites/25/2021/10/Desired-pH-Range-List.pdf), [Ebben – Cornus florida f. rubra](https://ebben.nl/nl/treeebb/cofrubra-cornus-florida-f-rubra/pdf).
 
+## Wijnvaten
+
+Vastgelegd 29 november 2026. In de achtertuin staan vier wijnvaten, los van de zones. In de Sheet zijn het de plekken `wijnvat-1`, `wijnvat-2` en `hoge-wijnvaten`.
+
+| Vat | Plant | Opmerking |
+|---|---|---|
+| Half wijnvat 1 | Servisch klokje (*Campanula poscharskyana*) | Lichtpaarse, stervormige klokjes; lichter dan het Dalmatiaans klokje in de voortuin. Groeit snel. |
+| Half wijnvat 2 | Munt (*Mentha*, soort onbekend) | In het vat kan de munt niet woekeren. |
+| Twee hoge wijnvaten | Bermzegge (*Carex divulsa*), 2 stuks, elk in een emmer | De emmers gaan er in de winter uit, zodat de vaten droog staan. |
+
+**Onderhoud en snoei** (eigen inschatting)
+
+- **Servisch klokje:** na de bloei (augustus) terugknippen tot op het blad; dat geeft vaak nabloei en houdt de plant compact. Breidt zich uit: delen of inperken in maart–april als het vat te vol raakt. Geen mest nodig.
+- **Munt:** blaadjes plukken van mei tot september. In juli halverwege terugknippen voor vers blad, of laten bloeien voor de insecten. Afgestorven stengels de winter over laten staan en in maart terugknippen tot net boven de grond. Elke 2–3 jaar verjongen in maart–april: kluit uit het vat, het kale midden weg, een stuk van de rand terug in verse grond met wat compost. Bij roest (oranje vlekjes) de stengels tot de grond afknippen.
+- **Bermzegge:** in maart uitkammen of terugknippen; in april delen als de pol te groot wordt voor de emmer. Controleer of de emmers afvoergaten hebben.
+- **Water:** vaten en emmers drogen in de zon snel uit. Van april tot september water geven als de grond op 2 cm droog aanvoelt; munt wil vochtiger staan dan het Servisch klokje.
+- **Winter (november):** de emmers met bermzegge uit de hoge vaten halen en op een beschutte plek zetten (bermzegge is winterhard; bij voorkeur ingegraven of dicht tegen elkaar). De hoge vaten droog afdekken met een deksel of zeil. De halve vaten op potvoetjes of latjes zetten met de afvoergaten vrij, zodat er geen water in blijft staan en de bodem droog blijft; het hout gaat dan langer mee.
+- **Voorjaar (maart–april):** na het terugknippen de emmers terug in de hoge vaten.
+
 ## Alle planten — beschrijving & links
 
 **Bijen- en vogelscore (aangevuld 24 november 2026):**
@@ -254,7 +275,9 @@ Bronnen: [Cropaia – How to lower soil pH](https://cropaia.com/blog/how-to-lowe
 | Longkruid | Pulmonaria officinalis | S | Vroege roze-blauwe bloemen, gevlekt blad, houdt van schaduw | 1 | 1 (e) | Bijen: Imkerpedia N1/P1 (honingbij; vroege hommels en sachembijen, eigen kennis) | – | [Wikipedia](https://en.wikipedia.org/wiki/Pulmonaria_officinalis) |
 | Ooievaarsbek | Geranium 'Rozanne' | A, B | Blauwpaarse bloemen van juni tot de vorst | 3 (e) | 1 (e) | Bijen: niet in Imkerpedia (andere Geranium-soorten vaak N3/P3); Ebben noemt bijen | – | [Wikipedia](https://en.wikipedia.org/wiki/Geranium_%27Rozanne%27) |
 | Vingerhoedskruid | Digitalis purpurea | A | Hoge bloemtorens in de zomer, tweejarig, zaait zichzelf uit | 2 (e) | 3 (e) | Bijen: niet in Imkerpedia; Radar/FLORON: populair bij hommels. Vogels: lijst vaste planten Vogelbescherming | ⏳ tweejarig, laat uitzaaien | [Wikipedia](https://en.wikipedia.org/wiki/Digitalis_purpurea) |
-| Bermzegge | Carex divulsa | plek nog te kiezen | Inheemse, groenblijvende zegge van ±40 cm voor structuur in de winter; zon tot schaduw, ook op klei | 0 (e) | 1 (e) | Bijen: windbestoven zegge (eigen inschatting) | – | [RHS](https://www.rhs.org.uk/plants/128685/wd/details) |
+| Bermzegge | Carex divulsa | hoge wijnvaten (emmer) | Inheemse, groenblijvende zegge van ±40 cm voor structuur in de winter; zon tot schaduw, ook op klei | 0 (e) | 1 (e) | Bijen: windbestoven zegge (eigen inschatting) | – | [RHS](https://www.rhs.org.uk/plants/128685/wd/details) |
+| Servisch klokje | Campanula poscharskyana | half wijnvat | Lichtpaarse, stervormige klokjes; groeit snel en hangt over de rand | 3 (e) | 1 (e) | Eigen inschatting: open klokjes, veel bezocht door bijen en hommels | – | [Wikipedia](https://en.wikipedia.org/wiki/Campanula_poscharskyana) |
+| Munt | Mentha (soort onbekend) | half wijnvat | Geurig kruid; in het vat kan hij niet woekeren | 3 (e) | 0 (e) | Eigen inschatting: bloeiende munt trekt veel bijen, hommels en zweefvliegen | – | [Wikipedia](https://en.wikipedia.org/wiki/Mentha) |
 | Judaspenning | Lunaria annua | B | Paarse lentebloemen, daarna zilverkleurige ronde zaaddozen ('penningen') die tot in de winter blijven staan; tweejarig, zaait zichzelf uit | 3 | 3 (e) | Bijen: Imkerpedia N3/P3. Vogels: lijst vaste planten Vogelbescherming | ⏳ tweejarig, laat uitzaaien | [Wikipedia](https://en.wikipedia.org/wiki/Lunaria_annua) |
 | Sierui | Allium hollandicum | B | Paarse bolvormige bloemen in mei-juni | 3 (e) | 1 (e) | Bijen: niet in Imkerpedia (A. giganteum N4/P4); Ecoflora: bijen- en vlinderplant | – | [Wikipedia](https://en.wikipedia.org/wiki/Allium_hollandicum) |
 | Kattenkruid | Nepeta 'Six Hills Giant' | B, C | Lavendelblauwe wolken, lang bloeiend, bijenmagneet | 3 (e) | 1 (e) | Bijen: Imkerpedia N. × faassenii N3/P3 (cultivar zelf niet in de lijst) | – | [Wikipedia](https://en.wikipedia.org/wiki/Nepeta) |
@@ -313,7 +336,9 @@ De bloeimaanden komen uit de bron in de laatste kolom; *Plan* betekent dat ze ee
 | Longkruid (*Pulmonaria officinalis*) | S | – | – | Bloei | Bloei | Bloei | Blad | Blad | Blad | Blad | Blad | – | – | Imkerpedia (bloei mrt–mei) |
 | Ooievaarsbek (*Geranium 'Rozanne'*) | A, B | – | – | – | Blad | Blad | Bloei | Bloei | Bloei | Bloei | Bloei | – | – | Plan ("juni tot de vorst") |
 | Vingerhoedskruid (*Digitalis purpurea*) | A | – | – | – | Blad | Blad | Bloei | Bloei | Bloei | Zaad | – | – | – | Radar/FLORON (bloei eind mei–sep) |
-| Bermzegge (*Carex divulsa*) | plek nog te kiezen | Win | Win | Blad | Blad | Blad | Blad | Blad | Blad | Blad | Blad | Blad | Win | groenblijvend (plan); bloei onopvallend |
+| Bermzegge (*Carex divulsa*) | hoge wijnvaten | Win | Win | Blad | Blad | Blad | Blad | Blad | Blad | Blad | Blad | Blad | Win | groenblijvend (plan); bloei onopvallend |
+| Servisch klokje (*Campanula poscharskyana*) | half wijnvat | Blad | Blad | Blad | Blad | Blad | Bloei | Bloei | Bloei | Bloei | Blad | Blad | Blad | eigen inschatting (bloei jun–sep) |
+| Munt (*Mentha*) | half wijnvat | – | – | – | Blad | Blad | Blad | Bloei | Bloei | Blad | Blad | – | – | eigen inschatting (bloei jul–aug) |
 | Judaspenning (*Lunaria annua*) | B | Zaad | Zaad | Blad | Blad | Bloei | Bloei | Zaad | Zaad | Zaad | Zaad | Zaad | Zaad | Imkerpedia (bloei mei–jun); zaaddozen plan |
 | Sierui (*Allium hollandicum*) | B | – | – | – | Blad | Bloei | Bloei | Zaad | Zaad | – | – | – | – | Plan (bloei mei–jun); Ecoflora (zaaddozen) |
 | Kattenkruid (*Nepeta 'Six Hills Giant'*) | B, C | – | – | – | Blad | Bloei | Bloei | Bloei | Bloei | Bloei | Blad | – | – | Imkerpedia (N. × faassenii mei–sep) |
@@ -393,10 +418,12 @@ Zie *Planning & stappen vanaf 31 oktober* voor de volledige stappenlijst met dat
 - **Dec–jan:** Druif snoeien (het deel aan onze kant van de schutting); verder vogels genieten
 - **Feb–mrt:** Clematis 'Ville de Lyon' snoeien; vaste planten terugknippen, mulchen
 - **Maart:** schorspad (en de schorsringen om de bomen) controleren en aanvullen als de laag dunner is dan 5 cm (zie *Schorspad*)
+- **Maart–april:** emmers met bermzegge terug in de hoge wijnvaten (zie *Wijnvaten*)
 - **April–mei:** Planten, zaaien zone D; blad van de uitgebloeide bollen laten afsterven
 - **Jun–aug:** Genieten, met de hand water geven bij droogte volgens *Water geven (indicatie per zone)*; kamperfoelie en klimhortensia snoeien na de bloei
 - **September–half december:** Bollen poten (sneeuwklokje en kievitsbloem zo vroeg mogelijk)
 - **Okt–dec:** Blad laten liggen in sauvage
+- **November:** wijnvaten winterklaar: emmers met bermzegge uit de hoge vaten, hoge vaten droog afdekken, halve vaten op potvoetjes (zie *Wijnvaten*)
 - **Half nov–apr:** Bomen planten (kluitbomen; niet bij vorst of op natte klei)
 
 ## Onderhoudskalender per plant
@@ -412,7 +439,9 @@ Legenda: ✂️ snoeien / terugknippen · 🌱 planten / zaaien · 🪴 delen / 
 | A | Ooievaarsbek 'Rozanne' (*Geranium 'Rozanne'*) |  |  | ✂️🪴 |  |  |  | ✂️ |  |  |  |  |  | Na de eerste bloei terugknippen voor nabloei. |
 | A | Vingerhoedskruid (*Digitalis purpurea*) ⏳ |  |  |  |  |  | 🌱 | 🌱 |  |  |  |  |  | Tweejarig: zaai in juni–juli, laat de zaaddozen staan. |
 | A | Kerstroos (oosterse) (*Helleborus orientalis*) | ✂️ | ✂️ |  |  |  |  |  |  | 🌱 | 🌱 |  |  | Oude bladeren vóór de bloei verwijderen. |
-| – | Bermzegge (*Carex divulsa*, plek nog te kiezen) |  |  | ✂️ | 🪴 |  |  |  |  |  |  |  |  | Uitkammen of terugknippen in het voorjaar. |
+| Wijnvaten | Bermzegge (*Carex divulsa*, in een emmer) |  |  | ✂️ | 🪴 |  |  |  |  |  |  |  |  | Uitkammen of terugknippen in maart; delen in april als de pol te groot wordt voor de emmer. Emmers in november uit de hoge vaten, in maart–april terug. |
+| Wijnvaten | Servisch klokje (*Campanula poscharskyana*) |  |  | 🪴 | 🪴 |  |  |  | ✂️ |  |  |  |  | Na de bloei terugknippen tot op het blad (nabloei, compact); delen of inperken als het vat vol raakt. |
+| Wijnvaten | Munt (*Mentha*) |  |  | ✂️🪴 | 🪴 |  |  | ✂️ |  |  |  |  |  | Plukken mei–sep; in juli halverwege terugknippen voor vers blad; dode stengels in maart weg; elke 2–3 jaar verjongen. |
 | A | Leliegras (*Liriope muscari*) |  |  | ✂️ | 🪴 |  |  |  |  |  |  |  |  | Oud blad in het voorjaar terugknippen; delen in het voorjaar. |
 | A | Sneeuwklokje (*Galanthus nivalis*) |  |  |  |  |  |  |  |  |  | 🌱 | 🌱 |  | Bolletjes zo snel mogelijk planten (Groei & Bloei). Blad na de bloei laten afsterven. |
 | A | Kievitsbloem (*Fritillaria meleagris*) |  |  |  |  |  |  |  |  | 🌱 | 🌱 | 🌱 |  | Zo snel mogelijk planten, op de vochtigste, licht beschaduwde plek. Blad na de bloei laten afsterven. |
@@ -478,6 +507,7 @@ Besloten 22 oktober 2026: De eigenaar doet in de eerste fases niets met irrigati
 | C | 8 m² | Laag tot medium | Eerste 6–8 weken na planten ±10 l/m² = ±80 l, plus Clematis 15 l = 15 l; daarna nauwelijks | Aster amellus en Salvia nemorosa zijn droogtetolerant: alleen laten aanslaan. |
 | D | 4 m² | Geen | Geen regulier water | Alleen bij het zaaien en laten aanslaan (nieuwe lavendel, Agastache). De druif wortelt bij de buren en krijgt van ons geen water. |
 | Bomen | 2 stuks | Eerste jaren regelmatig | 40–60 l per boom per week in droge perioden, jaar 1–2 (kornoelje eerder en vaker) | Samen 80–120 l. Kornoelje bij voorkeur met regenwater (zie pH-beheer). |
+| Wijnvaten | 2 halve en 2 hoge vaten | Hoog in de zon | Als de grond op 2 cm droog aanvoelt, in warme weken soms meerdere keren | Vaten en emmers drogen snel uit; munt wil vochtiger staan dan het Servisch klokje. |
 
 **Totaal in een droge week, jaar 1–2:** ongeveer 400–550 l voor de hele tuin (B 165–220 l, A + S ±85–105 l, C ±80–95 l alleen de eerste 6–8 weken, bomen 80–120 l). Over 10–12 droge weken is dat ongeveer 4–6,5 m³ per seizoen (schatting). Met de slang is het afmeten het makkelijkst: tel de seconden die een emmer van 10 l nodig heeft om vol te lopen en reken dat om per zone.
 
@@ -677,7 +707,7 @@ Soorten die uit de definitieve plantenlijst zijn gevallen (besluit 19 oktober 20
 - Stroom en verlichting (25 november 2026): bij de ton is stroom. Er ligt één elektrakabel naar het terras bij de kas, nog zonder stroom; die moet in de veranda worden aangesloten. Geen kabelbuis. Verlichting volgt later.
 - pH kornoelje (bijgewerkt 24 november 2026): gemeten pH 7 met vrije kalk; er is een zure plantplek gemaakt met DCM Vivimus Rhodo en de kornoelje is geplant. Nog te doen: in het voorjaar de pH van de plantplek meten en noteren, en bij voorkeur regenwater geven. De waterhardheid is bekend: 7,7 °dH, zacht (25 november 2026).
 - Actiepunt: meet de zonuren op de plek midden in de tuin waar Aster amellus, Salvia nemorosa en Liatris spicata komen (zone C). De schutting in zone D staat op het zuiden (eigenaar, 22 oktober 2026): geen controle meer nodig voor de druif.
-- Bermzegge (*Carex divulsa*): krijgt waarschijnlijk nog een plek; welke plek is nog te kiezen (25 november 2026).
+- Wijnvaten (29 november 2026): het klokje is *Campanula poscharskyana* (bevestigd); de soort munt is nog onbekend.
 - Subsidie: aangevraagd (gemeld 24 november 2026) voor ontstenen en de krentenboom. Wacht op het besluit (binnen 8 weken). De groene gevel kan eventueel later apart, als de gemeente dat toestaat.
 - Actiepunt: beslis over de fasering in drie stappen. Herfst 2026 het skelet (tegels weg, ondergrond, bomen, klimsteun, kale grond afdekken; de bollen zijn verschoven naar najaar 2027). Voorjaar 2027 de beplanting (klimplanten en vaste planten in A, B en C, zone D zaaien, mulch). Najaar 2027 en 2028 de rest (zone S, aanvullen, verlichting). Daarna de planning aanpassen. Let op de zes-maandentermijn van de subsidie (zie *Subsidie*).
 - De zones zijn uitgezet en de plantvakken zijn gevuld (24 november 2026). De oppervlaktes van 22 oktober 2026 (±27 m²) blijven het uitgangspunt voor mulch en water geven.
