@@ -22,3 +22,4 @@ Geschiedenis van de besluiten over de moestuin. Het plan zelf (`moestuinplan.md`
 - 2026-11-30: bak 10 is ±2,0 × 0,7 m geworden (inkorttaak vervallen); nieuwe bloemenbak 11 van ±2,0 × 0,7 m; bak 10 en 11 krijgen geen RVS-band (§1).
 - 2026-11-30: bak 8 wordt een eigen kinderbak; bak 7 en 11 en de voorteelt in bak 5 blijven open, voorstellen staan in één projecttaak in de Sheet; irrigatie nog in overweging (§2, §5).
 - 2026-11-30: plan en geschiedenis gesplitst. De wijzigingen staan voortaan in dit bestand (niet meer in `overdracht/wijzigingen.md`). De taaktabellen zijn uit het plan gehaald: taken staan alleen in de Sheet (§4). Kasopzet is een hoepelopzet (§1).
+- 2026-11-30: uitgangspunt: in principe alles zelf binnen voorzaaien; zoete aardappel uit eigen stekjes in plaats van gekochte plantjes (§3).

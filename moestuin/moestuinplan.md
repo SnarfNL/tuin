@@ -75,7 +75,7 @@ Bak 1 ↔ 4 en bak 2 ↔ 3 wisselen om het jaar, zodat dezelfde plantenfamilie n
 
 ## 3. Gewassen, kruiden en fruit
 
-Plantafstanden gelden voor bakken van 1,5 m breed. Bij "binnen zaaien" kunnen ook kant-en-klare plantjes gekocht worden.
+Plantafstanden gelden voor bakken van 1,5 m breed. Uitgangspunt **(besloten)**: in principe alles zelf binnen voorzaaien, in de tuinkas thuis. Wortel liever direct in de bak zaaien: bij verplanten worden de wortels vaak vertakt [eigen inschatting].
 
 ### Groenten
 
@@ -88,7 +88,7 @@ Plantafstanden gelden voor bakken van 1,5 m breed. Bij "binnen zaaien" kunnen oo
 | Wortel | *Daucus carota* subsp. *sativus* | Apiaceae | Zaad | — | mrt–jul | — | jun–nov | Rijen 20 cm, dunnen tot 3–5 cm [eigen inschatting] | Insectengaas vanaf het zaaien tegen de wortelvlieg (eerste vlucht m-apr–b-jul, daarna jul–okt) |
 | Lente-ui | *Allium fistulosum* | Amaryllidaceae | Zaad | — | mrt–jul [eigen inschatting] | — | mei–okt | Rijen 15–20 cm [eigen inschatting] | Tussen de wortels: de uiengeur maakt het de wortelvlieg moeilijker |
 | Rode biet | *Beta vulgaris* subsp. *vulgaris* (Conditiva-groep) | Amaranthaceae | Zaad | — | apr–jul | — | jul–okt | Rijen 25 cm, 5 cm in de rij na dunnen | Zaad is een kluwen: altijd dunnen. Uitgedund blad is eetbaar |
-| Zoete aardappel | *Ipomoea batatas* | Convolvulaceae | Plantjes kopen | — | — | e-mei–b-jun, na de laatste vorst | sep–okt, vóór de eerste vorst | 40–50 cm [eigen inschatting] | Wil warmte (90–120 warme dagen); onder de kasopzet. Gevoelig onder 10 °C |
+| Zoete aardappel | *Ipomoea batatas* | Convolvulaceae | Plantgoed (stekjes) | Stekjes trekken uit een knol: mrt–apr | — | e-mei–b-jun, na de laatste vorst | sep–okt, vóór de eerste vorst | 40–50 cm [eigen inschatting] | Wil warmte (90–120 warme dagen); onder de kasopzet. Gevoelig onder 10 °C |
 | Knoflook | *Allium sativum* | Amaryllidaceae | Plantgoed (tenen) | — | okt–m-nov; in 2027 eenmalig feb–mrt (kleinere bollen) | — | jun–jul (als ⅔ van het loof dor is) | 10–15 cm [eigen inschatting] | Grootste tenen planten. Na de oogst laten drogen met het loof eraan |
 | Pluksla | *Lactuca sativa* | Asteraceae | Zaad | — | e-feb–apr (onder de kasopzet) | — | apr–jun | Rijen 20 cm [eigen inschatting] | Nog geen bak. Blad plukken, plant laten staan |
 | Veldsla (najaar) | *Valerianella locusta* | Caprifoliaceae | Zaad | — | aug–sep | — | okt–mrt | Rijen 10 cm [eigen inschatting] | Onder de kasopzet de hele winter te oogsten |
