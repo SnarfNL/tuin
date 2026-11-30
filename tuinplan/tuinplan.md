@@ -8,6 +8,8 @@ Vijf zones · Drie thema's · Vier seizoenen · Vogels & Bijen
 
 **Bijgewerkt 29 november 2026:** de wijnvaten in de achtertuin zijn toegevoegd: een half wijnvat met Servisch klokje (*Campanula poscharskyana*), een half wijnvat met munt en twee hoge wijnvaten met de bermzegges in een emmer (zie *Wijnvaten*).
 
+**Bijgewerkt 30 november 2026:** de subsidie is afgerond en uit het plan gehaald. De fasering is besloten: alles wordt in voorjaar 2027 geplant, ook zone S. Zone S loopt over in zone A en B; sommige planten komen op de grens. Voor de vogels komen er een ondiepe drink- en badschaal en 1–2 nestkastjes aan de schaduwmuur in zone S. Zone D krijgt in het eerste jaar water tot de nieuwe planten zijn aangeslagen. Optioneel gaan de krokussen nog in december 2026 de grond in, als er een vorstvrije week komt.
+
 **Vervallen (25 november 2026):** de klimroos *Rosa* 'New Dawn' (zone B) en het vergeet-mij-nietje (*Myosotis*, zone D) zijn uit het plan gehaald; in de Sheet staan ze op vervallen. De bermzegge (*Carex divulsa*) staat sinds 29 november 2026 in twee emmers in de hoge wijnvaten (zie *Wijnvaten*). De plantenlijst telt nu 48 soorten. De plantplek en mest per zone zijn hierop bijgewerkt.
 
 **Levensduur:** ⏳ = verwachte levensduur korter dan 3 jaar (eenjarig of tweejarig; blijft in het plan, zaait zich meestal uit of moet worden herzaaid) · ⏱ = kortlevend, ongeveer 2–4 jaar (grensgeval; op klei vaak korter, vervang of deel tijdig). Besluit 18 oktober 2026: de ⏳-soorten in zone D (Centaurea en de tweejarigen) blijven; eenjarigen worden herzaaid en tweejarigen mogen uitzaaien. De ⏱-soorten blijven ook; in jaar 3–4 worden ze gecontroleerd en zo nodig gedeeld of bijgeplant.
@@ -162,11 +164,12 @@ Vijf zones · Drie thema's · Vier seizoenen · Vogels & Bijen
 - *Sarcococca* en *Helleborus niger*: bij het pad of de ingang, zodat de wintergeur te ruiken is.
 - **Bosaster:** 1–2 planten *Aster divaricatus* voor witte bloei in augustus–oktober. Ebben noemt hem geschikt voor halfschaduw en waardevol voor bijen en vlinders; Arjan Schepers noemt hem voor halfschaduw en schaduw.
 - **Wilde hyacint (najaar 2027):** bollen tussen de vaste planten, zonder mest; aantal nog te bepalen.
-- Zone S telt 10 soorten op 2–3 m² (zie *Open punten*).
+- **Grens met A en B (30 november 2026):** zone S telt 10 soorten op 2–3 m², maar loopt over in zone A en B. Sommige planten komen daarom op de grens. Eigen inschatting: *Sarcococca*, *Helleborus niger* en *Pulmonaria* verdragen ook halfschaduw en passen daar het best.
+- **Nestkastjes (30 november 2026):** 1–2 nestkastjes aan de schaduwmuur, bijvoorbeeld voor pimpelmezen. Ophangen in december–januari en elk jaar in oktober schoonmaken (zie *Vogel-tips*).
 
 ### Bollen per zone (besloten 14 november 2026)
 
-De aantallen zijn een eigen schatting van Claude, geen bronwaarde. De bloeikleuren komen uit eigen kennis, behalve waar een bron is genoemd. **Verschoven naar najaar 2027 (besloten 25 november 2026):** het vriest al, dus voor 2026 zijn we te laat. Alle bollen, ook *Allium hollandicum* en de wilde hyacint, gaan in september tot half december 2027 de grond in; sneeuwklokje en kievitsbloem zo vroeg mogelijk in dat venster. Bestel ze in de zomer van 2027 en pas de aantallen dan aan.
+De aantallen zijn een eigen schatting van Claude, geen bronwaarde. De bloeikleuren komen uit eigen kennis, behalve waar een bron is genoemd. **Verschoven naar najaar 2027 (besloten 25 november 2026):** het vriest al, dus voor 2026 zijn we te laat. Alle bollen, ook *Allium hollandicum* en de wilde hyacint, gaan in september tot half december 2027 de grond in; sneeuwklokje en kievitsbloem zo vroeg mogelijk in dat venster. Bestel ze in de zomer van 2027 en pas de aantallen dan aan. **Optioneel (30 november 2026):** komt er begin december 2026 nog een vorstvrije week, dan kunnen de krokussen alsnog de grond in. Lentebollen kunnen tot half december worden geplant, op een dag en nacht dat het niet vriest ([Gamma](https://www.gamma.nl/klusadvies/a/bloembollen-planten)).
 
 | Zone | Bollen (aantal) | Kleur en bloei |
 |---|---|---|
@@ -267,7 +270,7 @@ Vastgelegd 29 november 2026. In de achtertuin staan vier wijnvaten, los van de z
 | Kerstroos (oosterse) | Helleborus orientalis | A, B | Enkelbloemige oosterse kerstroos; bloeit in de kou, groenblijvend blad, 40–50 cm | 2 (e) | 1 (e) | Bijen: niet in Imkerpedia; MAX Vandaag noemt hem een vroege bijenplant | – | [Wikipedia](https://en.wikipedia.org/wiki/Helleborus_orientalis) |
 | Kerstroos | Helleborus niger | S | Witte bloemen jan–mrt, bloeit in de kou | 1 | 1 (e) | Bijen: Imkerpedia N1/P1 | – | [Wikipedia](https://nl.wikipedia.org/wiki/Kerstroos) |
 | Purperklokje | Heuchera | A | Kleurrijk blad heel jaar, bloeit zomer | 2 (e) | 1 (e) | Bijen: Imkerpedia N1–3/P0 per soort; cultivar nog niet gekozen | – | [Wikipedia](https://nl.wikipedia.org/wiki/Purperklokje) |
-| Akelei (wild) | Aquilegia vulgaris | A | Ridderspoor met paarse, enkelvoudige bloemen, lente | 3 | 1 (e) | Bijen: Imkerpedia N0/P3 | ⏱ kortlevend (±2–4 jaar), op klei vaak korter | [Wikipedia](https://en.wikipedia.org/wiki/Aquilegia_vulgaris) |
+| Akelei (wild) | Aquilegia vulgaris | A | Wilde akelei met paarse, enkelvoudige bloemen, lente | 3 | 1 (e) | Bijen: Imkerpedia N0/P3 | ⏱ kortlevend (±2–4 jaar), op klei vaak korter | [Wikipedia](https://en.wikipedia.org/wiki/Aquilegia_vulgaris) |
 | Geschubde mannetjesvaren | Dryopteris affinis 'Crispa' | S | Compacte varen, semi-evergreen, schaduw | 0 | 3 (e) | Bijen: varen, bloeit niet. Vogels: varens staan op de lijst vaste planten van Vogelbescherming | – | [Wikipedia](https://en.wikipedia.org/wiki/Dryopteris_affinis) |
 | Lavendel | Lavandula angustifolia | D | Bijendroom, geurig, droogtebestendig | 5 | 3 (e) | Bijen: Imkerpedia N5/P0. Vogels: lijst vaste planten Vogelbescherming | – | [Wikipedia](https://nl.wikipedia.org/wiki/Echte_lavendel) |
 | Groot sterrenscherm | Astrantia major ('Rubra') | A | Subtiele stervormen, lang bloeiend | 2 | 1 (e) | Bijen: Imkerpedia N2/P2 | – | [Wikipedia](https://en.wikipedia.org/wiki/Astrantia_major) |
@@ -397,7 +400,8 @@ Zie *Planning & stappen vanaf 31 oktober* voor de volledige stappenlijst met dat
 - Amelanchier (zone C) = bessen in juni–juli
 - Cornus florida (zone A) = rode bessen in de herfst
 - Klimop in zone S = nestplaats
-- Waterbassin in zone D = ideaal
+- Ondiepe drink- en badschaal (besloten 30 november 2026): elke paar dagen vers water en wekelijks schoonborstelen, ook in de winter; bij vorst ijsvrij houden. Zet hem op een open plek met zicht rondom en dekking op een paar meter (eigen inschatting). Plaatsen in voorjaar 2027.
+- Nestkastjes (besloten 30 november 2026): 1–2 aan de schaduwmuur in zone S. Ophangen in december–januari: voor de winter is beter, want vogels schuilen er in koude nachten en wennen aan de kast. Schoonmaken in de herfst, als alle vogels klaar zijn met broeden; niets terugleggen ([Natuurmonumenten](https://www.natuurmonumenten.nl/pdf/aanvragen/vogelhuispakket)).
 
 ### 🌸 Nieuwe klimmers
 
@@ -505,7 +509,7 @@ Besloten 22 oktober 2026: De eigenaar doet in de eerste fases niets met irrigati
 | A | 4,5 m² | Medium | 12–15 l/m² = 54–68 l | De kornoelje valt hier ook onder, zie bomen. |
 | S | 2,5 m² (2–3) | Medium | 12–15 l/m² = 30–38 l | Moet vochtig blijven (varens, Astilbe); minder gieten maar niet laten uitdrogen. |
 | C | 8 m² | Laag tot medium | Eerste 6–8 weken na planten ±10 l/m² = ±80 l, plus Clematis 15 l = 15 l; daarna nauwelijks | Aster amellus en Salvia nemorosa zijn droogtetolerant: alleen laten aanslaan. |
-| D | 4 m² | Geen | Geen regulier water | Alleen bij het zaaien en laten aanslaan (nieuwe lavendel, Agastache). De druif wortelt bij de buren en krijgt van ons geen water. |
+| D | 4 m² | Geen (behalve het eerste jaar) | Geen regulier water | Eerste jaar (april–juni 2027): nieuwe planten en zaaisel water geven tot ze zijn aangeslagen (besloten 30 november 2026). Daarna geen regulier water. De druif wortelt bij de buren en krijgt van ons geen water. |
 | Bomen | 2 stuks | Eerste jaren regelmatig | 40–60 l per boom per week in droge perioden, jaar 1–2 (kornoelje eerder en vaker) | Samen 80–120 l. Kornoelje bij voorkeur met regenwater (zie pH-beheer). |
 | Wijnvaten | 2 halve en 2 hoge vaten | Hoog in de zon | Als de grond op 2 cm droog aanvoelt, in warme weken soms meerdere keren | Vaten en emmers drogen snel uit; munt wil vochtiger staan dan het Servisch klokje. |
 
@@ -587,82 +591,30 @@ Geparkeerd; verlichting volgt later. Hieronder staan de uitgangspunten en de vra
 - Laagspanning (12/24 V, eenvoudig en veilig) of 230 V (installateur nodig)?
 - Welke elementen moeten verlicht worden en welke sfeer is gewenst?
 
-## Subsidie (klimaatadaptatie, gemeente Urk voor Dronten)
-
-**Aangevraagd (gemeld 24 november 2026):** ontstenen en vergroenen (39,6 m², €198) en de krentenboom (stamomtrek 12–14 cm, €35), samen €233; de groene gevel en de kornoelje zitten niet in deze aanvraag (de aanvraag zelf staat in het project Tuin). Het besluit komt binnen 8 weken (eenmalig te verlengen met 4 weken). Hieronder de informatie van 22 oktober 2026. De gemeente Urk behandelt de aanvragen namens Dronten, Urk en de Noordoostpolder (*Subsidieregeling klimaatadaptatie maatregelen van de DUN-gemeenten 2026–2028*). De regeling loopt van 1 oktober 2026 tot en met 31 december 2028, zolang het budget strekt (op = op). Dronten heeft een budget van €53.662 (maximaal €17.887 per jaar).
-
-**Wat dit plan kan opleveren (indicatie)**
-
-| Maatregel | Regel | In dit plan | Bedrag |
-|---|---|---|---|
-| Ontstenen en vergroenen | €5 per m² verwijderde verharding, minimaal 5 m², maximaal €500; alleen bestaande verharding (geen eerste aanleg); nooit meer dan de gemaakte kosten | 110 tegels van 60×60 cm = 39,6 m² verwijderd, maar ±27 m² wordt beplant | €135 (27 m² beplant) tot €198 (39,6 m² verwijderd) |
-| Bomen planten | €35 per boom, maximaal 5 bomen en €175 per pand; stamomtrek minimaal 12 cm op 1 m hoogte (website zegt 10–12 cm); in de volle grond | Krentenboom (C), halfstam. De kornoelje (A) is een struikvorm uit pot of volle grond; Directplant noemt geen stamomtrek, dus die haalt de 12 cm waarschijnlijk niet | €35 (€70 als de kornoelje de stamomtrek wel haalt) |
-| Groene gevel | 100% van de kosten, maximaal €25 per m² klimconstructie, minimaal 4 m², maximaal €500; klimplanten in de vaste grond | Rankdraden of rooster op de muren in B, C en S (m² nog te bepalen). De schutting in D telt niet mee: dat is geen gevel | €0 tot €500 |
-
-Totaal ongeveer **€170 tot €733** (€205 tot €768 als de kornoelje de stamomtrek wel haalt). Zeker is alleen het deel voor tegels en de krentenboom (€170 tot €233).
-
-**Voorwaarden en valkuilen**
-
-- **Achteraf:** de aanvraag wordt na de uitvoering beoordeeld en achteraf uitbetaald. Vooraf aanvragen is niet nodig; de tegels mogen op 31 oktober gewoon weg.
-- **Termijn:** aanvragen binnen zes maanden na aankoop én realisatie (artikel 1.6 d). Niet duidelijk is vanaf welk moment de termijn loopt als je in fases werkt (tegels nov 2026, planten apr–mei 2027); zie de vragen hieronder.
-- **Bij de aanvraag:** aanvraagformulier, factuur of aankoopbewijs, minimaal twee foto's (voor en na), bij ontstenen een inmeting van het verwijderde oppervlak, een eventuele vergunning, bij een huurder schriftelijke toestemming van de eigenaar.
-- **Volgorde:** op volgorde van binnenkomst van de volledige aanvraag; bij dezelfde dag loting. Besluit binnen acht weken, eenmalig te verlengen met vier weken.
-- **Eén aanvraag:** de regeling zegt één aanvraag per categorie per pand; de website zegt één aanvraag per adres voor meerdere maatregelen. Er mag voor het pand nog geen eerdere subsidie voor dezelfde regeling zijn verleend.
-- **Geen stapeling** van verschillende subsidiestromen.
-- **Blijvend:** de voorzieningen moeten blijvend in stand worden gehouden en onderhouden; de gemeente mag ter plaatse controleren.
-- **Inheems:** inheemse soorten van een kweker met een groen certificaat gelden als voorkeur, niet als eis. Kornoelje en krentenboom zijn geen inheemse soorten (eigen inschatting).
-- **Pand:** een bestaand pand (opgeleverd vóór 1 januari 2026) binnen de bebouwde kom.
-- **Gezamenlijke aanvraag:** 25% extra bij minimaal drie aanvragers met verschillende panden en één penvoerder.
-- **Niet van toepassing in dit plan:** regenton van 120 l, groen dak, groene erfafscheiding en hemelwaterinstallaties.
-
-**Vóór 31 oktober doen**
-
-1. Foto's maken van alle tegels die verdwijnen.
-2. Het te verwijderen oppervlak meten en noteren (de subsidie rekent per m² verwijderde bestrating, niet per tegel).
-3. Facturen en bonnen van planten, bomen en klimsteun bewaren.
-
-**Vragen aan de gemeente (klimaatadaptatie@urk.nl of 0527 - 68 98 68)**
-
-1. Telt voor ontstenen het verwijderde oppervlak (39,6 m²) of alleen het deel dat beplant wordt (±27 m²)? Wat als een deel een pad of terras blijft?
-2. Mogen bomen, ontstenen en klimsteun apart worden aangevraagd? Loopt de termijn van zes maanden per maatregel, en vanaf wanneer (aankoop of afronding)? Dit raakt de fasering van het plan.
-3. Is een volledige herinrichting "eerste aanleg" (uitgesloten) of het vervangen van bestaande verharding?
-4. Stamomtrek: 10–12 cm (website) of minimaal 12 cm (regeling)?
-5. Tellen Dronten-acties zoals een gratis boom of plantenpakket als stapeling?
-
-**Links**
-
-- [Dronten: Subsidie voor het vergroenen van uw tuin of terrein](https://www.dronten.nl/actueel/subsidie-voor-het-vergroenen-van-uw-tuin-of-terrein) (verwijst naar Urk)
-- [Urk: Subsidie voor het vergroenen van uw tuin of terrein](https://www.urk.nl/subsidie-voor-het-vergroenen-van-uw-tuin-of-terrein) (overzicht en budget)
-- [Urk: Ontstenen en vergroenen](https://www.urk.nl/ontstenen-en-vergroenen)
-- [Urk: Het planten van bomen](https://www.urk.nl/het-planten-van-bomen)
-- [Urk: Groene gevel](https://www.urk.nl/groene-gevel)
-- [Regeling: Subsidieregeling klimaatadaptatie maatregelen van de DUN-gemeenten 2026–2028](https://lokaleregelgeving.overheid.nl/CVDR767494)
-- Aanvraagformulier: via de knop "Subsidie aanvragen" op de pagina van de maatregel (een directe link is niet gevonden).
-- Contact: klimaatadaptatie@urk.nl · 0527 - 68 98 68
-
 ## Planning & stappen vanaf 31 oktober
 
-**Stand 25 november 2026:** de tegels zijn weg, de zones zijn uitgezet als licht verhoogde plantvakken met een rand en gevuld, beide bomen staan erin met boomsteun en een ring van schors, het schorspad ligt er en de subsidie is aangevraagd. Stap 1, 1a, 2, 3, 5, 6 en 13a zijn gedaan. Stap 4 en 7a vervallen; de bollen (stap 7) gaan naar najaar 2027. De taken staan in de Sheet (tabblad *Projecttaken*). De overige data zijn een voorstel en hangen af van het weer (nooit op natte klei werken) en van de levertijden.
+**Stand 25 november 2026:** de tegels zijn weg, de zones zijn uitgezet als licht verhoogde plantvakken met een rand en gevuld, beide bomen staan erin met boomsteun en een ring van schors, het schorspad ligt er en de subsidie is afgerond (30 november). Stap 1, 1a, 2, 3, 5, 6 en 13a zijn gedaan. **Fasering (besloten 30 november 2026):** alles wordt in voorjaar 2027 geplant, ook zone S. Stap 4 en 7a vervallen; de bollen (stap 7) gaan naar najaar 2027. De taken staan in de Sheet (tabblad *Projecttaken*). De overige data zijn een voorstel en hangen af van het weer (nooit op natte klei werken) en van de levertijden.
 
 | # | Stap | Wanneer | Afhankelijk van | Bestellen / regelen | Status |
 |---|---|---|---|---|---|
-| 0 | Resterende besluiten nemen: maximale hoogte van de grassen, stroom voor verlichting, verlichting | Nu t/m 30 okt | — | — | Open |
+| 0 | Resterende besluiten nemen: maximale hoogte van de grassen, stroom voor verlichting, verlichting | Nu t/m 30 okt | — | — | Gedaan (grassen besloten 18 okt; verlichting geparkeerd, zie stap 14) |
 | 1 | Zones uitzetten en de m² per zone controleren (nagerekend 22 okt: A 4,5, S 2–3, B 8, C 8, D 4 = ±27 m²), afschot; zonnigste plek midden in de tuin aanwijzen voor Aster en Salvia (zone C) | Nu t/m 30 okt | Besluiten | — | Gedaan (zones uitgezet als licht verhoogde plantvakken met rand, 16 nov) |
-| 1a | Subsidie voorbereiden: foto's van alle tegels en een inmeting van het te verwijderen oppervlak maken; vragen stellen aan gemeente Urk (zie *Subsidie*) | Nu t/m 30 okt | Stap 1 | Meetlint, foto's | Gedaan (foto's en inmeting voor de aanvraag) |
+| 1a | Subsidie voorbereiden: foto's van alle tegels en een inmeting van het te verwijderen oppervlak maken | Nu t/m 30 okt | Stap 1 | Meetlint, foto's | Gedaan (foto's en inmeting voor de aanvraag) |
 | 2 | Bestaande tegels verwijderen | Za 31 okt | Droog weer, afvoer geregeld | — | Gedaan (tegels weg, stand 7 nov) |
 | 3 | Ondergrond beoordelen: zandlaag en fundering, verdichting, waterafvoer en afschot; pH en kalkgehalte van zone A laten meten | 1–8 nov | Stap 2 | Hoeveelheden compost, zand, perliet bepalen; bodemlab voor pH en kalk | Gedaan (pH op de plek van de kornoelje zelf gemeten: pH 7, bruiste bij de azijntest (vrije kalk), 21 nov) |
 | 4 | ~~Lege kabelbuis leggen~~ | — | — | — | Vervallen (25 nov: geen kabelbuis; er ligt al een elektrakabel naar het terras bij de kas) |
 | 5 | Kleibodem per zone behandelen, alleen op droge dagen (A, B, C, D, S) | 16–30 nov | Stap 4 | Compost, scherp zand, perliet, potgrond, bladcompost | Gedaan (alle plantvakken gevuld, 24 nov) |
-| 6 | Krentenboom planten met boompaal en ring in C; kornoelje (struikvorm, Directplant) in A zodra de pH op de streefwaarde zit | Krentenboom half nov – begin dec; kornoelje half nov – eind apr, verwacht mrt–apr als zwavel en hermeten nodig zijn | Stap 5; pH-meting en -correctie (kornoelje), zie pH-beheer kornoelje | Krentenboom nu te bestellen; kornoelje (Directplant, struikvorm; maat en pot of volle grond nog te kiezen) pas na de pH-meting; krentenboom: stamomtrek minimaal 12 cm (subsidie) | Gedaan (beide bomen geplant, met boomsteun en een ring van schors; krentenboom 21 nov, kornoelje op een zure plantplek met DCM Vivimus Rhodo) |
+| 6 | Krentenboom planten met boompaal en ring in C; kornoelje (struikvorm, Directplant) in A zodra de pH op de streefwaarde zit | Krentenboom half nov – begin dec; kornoelje half nov – eind apr, verwacht mrt–apr als zwavel en hermeten nodig zijn | Stap 5; pH-meting en -correctie (kornoelje), zie pH-beheer kornoelje | Krentenboom nu te bestellen; kornoelje (Directplant, struikvorm; maat en pot of volle grond nog te kiezen) pas na de pH-meting | Gedaan (beide bomen geplant, met boomsteun en een ring van schors; krentenboom 21 nov, kornoelje op een zure plantplek met DCM Vivimus Rhodo) |
 | 7 | Voorjaarsbollen planten: Allium en de wilde hyacint, en de bollen van 14 november (sneeuwklokje, boerenkrokus, krokus 'Cream Beauty', kievitsbloem, wilde narcis, Oosterse sterhyacint, druifhyacint); aantallen per zone staan onder *Bollen per zone* | Najaar 2027: sep – half dec; sneeuwklokje en kievitsbloem zo vroeg mogelijk | Stap 5 | Bollen bestellen in de zomer van 2027: ±295–300 stuks (eigen schatting) plus Allium en wilde hyacint | Open (verschoven, 25 nov: in 2026 te laat door de vorst) |
 | 7a | ~~Terugvaloptie bollen (potten of uitstellen)~~ | — | — | — | Vervallen (25 nov: de bollen gaan naar najaar 2027) |
 | 8 | Kale grond afdekken met bladcompost of mulch voor de winter | Dec | Stap 5 | Mulch | Open |
 | 9 | Steun plaatsen: rankdraden of rooster op de muur in zone C (besloten), rankdraden in B en S, rankdraden op de schutting in D voor de druif van de buren | Jan–feb | Stap 5 | Roestvrijstalen draad, muurbeugels of rooster | Open |
 | 10 | Klimplanten en vaste planten en zaad bestellen, ook de liatris (3 stuks), de aster 'Purple Dome' (1) en de bosaster (1–2); bij het kopen kiezen de eigenaars welke soorten in de volle zones A, D en S komen | Jan–feb | Levensduur-check | Alle planten en zaden | Open |
 | 11 | Klimplanten planten in B, C en S (de druif in D groeit al door de schutting) | Mrt–apr | Stap 9 | — | Open |
-| 12 | Vaste planten planten, ook de liatris (C), de aster 'Purple Dome' (B) en de bosaster (S); zone D zaaien (Centaurea) | Apr–mei | Stap 11 | — | Open |
+| 12 | Vaste planten planten in alle zones, ook zone S (besloten 30 nov), en de liatris (C), de aster 'Purple Dome' (B) en de bosaster (S); zone D zaaien (Centaurea). Zone D in het eerste jaar water geven tot alles is aangeslagen | Apr–mei | Stap 11 | — | Open |
 | 13 | 5 cm mulchen (niet in zone D, zie *Mulchen*) | Apr–mei | Stap 12 | Mulch | Open |
-| 13a | Subsidie aanvragen bij gemeente Urk na uitvoering: factuur, foto's voor en na, inmeting; binnen zes maanden na aankoop én realisatie. Of in één keer of per maatregel (bomen, ontstenen, klimsteun) hangt af van het antwoord van de gemeente (zie *Subsidie*) | Na stap 6, 9 en 12; mogelijk per maatregel eerder | Antwoord gemeente; stap 6, 9, 12 | Facturen en foto's bewaren | Gedaan (aangevraagd, gemeld 24 nov: ontstenen 39,6 m² en de krentenboom; groene gevel niet in deze aanvraag) |
+| 13a | Subsidie aanvragen | — | — | — | Gedaan (afgerond, 30 nov) |
+| 13b | Vogels: 1–2 nestkastjes ophangen aan de schaduwmuur in S (dec–jan); ondiepe drink- en badschaal plaatsen (mrt–apr) | Dec 2026 – apr 2027 | — | Nestkastjes, schaal | Open |
 | 14 | Elektrakabel naar het terras bij de kas aansluiten in de veranda (de kabel ligt er, nog zonder stroom); verlichting plaatsen | Later, nog te plannen | Besluit verlichting | Armaturen, trafo of stroompunt | Open (verlichting volgt later) |
 | 15 | Eerste jaar: met de hand water geven volgens *Water geven (indicatie per zone)* | Apr–sept | Stap 13 | — | Open |
 | 16 | Zone D onderhouden: Centaurea herzaaien, tweejarigen laten uitzaaien (zaadhoofden laten staan) | Jaarlijks vanaf 2028 | Stap 12 | Zaad | Open |
@@ -696,7 +648,7 @@ Soorten die uit de definitieve plantenlijst zijn gevallen (besluit 19 oktober 20
 - Actiepunt: meet de zonuren in het groeiseizoen (aanname: alleen de tuinkas en zone D hebben meer dan 6 uur zon).
 - Actiepunt: controleer hoogte en zonbehoefte per soort in de definitieve lijst (nu indicatief uit eigen kennis) en voeg een hoogtekolom met bronnen toe. De bijen- en vogelscores zijn op 24 november 2026 met bronnen aangevuld (zie *Alle planten*); de links in die tabel wijzen nog deels naar Engelstalige pagina's (Wikipedia, RHS).
 - Grondverbetering (24 november 2026): in alle zones wijkt de uitvoering af van het geplande mengsel (A, B en S oude tuingrond; C en D zand op klei met tuinaarde). Nog na te gaan wat er per zone in zit (compost, perliet, mest). Voorgesteld: niet meer spitten maar verbeteren met een mulchlaag (zie de zones en *Mulchen*).
-- Volle zones (bijgewerkt 25 november 2026): zone A, D en S hebben meer soorten dan er ruimte is (stand 14 november: A 9 soorten plus 3 bolsoorten op 4,5 m², D 9 plus 3 op 4 m², S 10 op 2–3 m²). De eigenaars houden dit zelf bij en kiezen welke soorten er komen als ze de planten kopen. Beoordeel ook de plantafstanden bij het uitzetten.
+- Volle zones (bijgewerkt 30 november 2026): zone A, D en S hebben meer soorten dan er ruimte is (stand 30 november: A 8 soorten incl. boom plus 3 bolsoorten op 4,5 m², D 8 incl. de druif plus 3 bolsoorten op 4 m², S 10 op 2–3 m², maar S loopt over in A en B). De eigenaars houden dit zelf bij en kiezen welke soorten er komen als ze de planten kopen. Beoordeel ook de plantafstanden bij het uitzetten.
 - Bollen (bijgewerkt 25 november 2026): voor 2026 te laat door de vorst; alle bollen gaan in september tot half december 2027 de grond in. De aantallen per zone zijn een eigen schatting; pas ze aan bij het bestellen in de zomer van 2027.
 - Kievitsbloem (14 november 2026, bijgewerkt 25 november): "ja op alles" was gelezen als nu planten; dat is niet meer aan de orde. Bevestig bij het bestellen in 2027 of de kievitsbloem erin blijft.
 - Druifhyacint (14 november 2026): kan zich in zone D uitbreiden (eigen inschatting), terwijl zone D al vol is. Na de eerste bloei beoordelen (voorjaar 2028, omdat de bollen in najaar 2027 de grond in gaan).
@@ -708,8 +660,10 @@ Soorten die uit de definitieve plantenlijst zijn gevallen (besluit 19 oktober 20
 - pH kornoelje (bijgewerkt 24 november 2026): gemeten pH 7 met vrije kalk; er is een zure plantplek gemaakt met DCM Vivimus Rhodo en de kornoelje is geplant. Nog te doen: in het voorjaar de pH van de plantplek meten en noteren, en bij voorkeur regenwater geven. De waterhardheid is bekend: 7,7 °dH, zacht (25 november 2026).
 - Actiepunt: meet de zonuren op de plek midden in de tuin waar Aster amellus, Salvia nemorosa en Liatris spicata komen (zone C). De schutting in zone D staat op het zuiden (eigenaar, 22 oktober 2026): geen controle meer nodig voor de druif.
 - Wijnvaten (29 november 2026): het klokje is *Campanula poscharskyana* (bevestigd); de soort munt is nog onbekend.
-- Subsidie: aangevraagd (gemeld 24 november 2026) voor ontstenen en de krentenboom. Wacht op het besluit (binnen 8 weken). De groene gevel kan eventueel later apart, als de gemeente dat toestaat.
-- Actiepunt: beslis over de fasering in drie stappen. Herfst 2026 het skelet (tegels weg, ondergrond, bomen, klimsteun, kale grond afdekken; de bollen zijn verschoven naar najaar 2027). Voorjaar 2027 de beplanting (klimplanten en vaste planten in A, B en C, zone D zaaien, mulch). Najaar 2027 en 2028 de rest (zone S, aanvullen, verlichting). Daarna de planning aanpassen. Let op de zes-maandentermijn van de subsidie (zie *Subsidie*).
+- Fasering (besloten 30 november 2026): alles wordt in voorjaar 2027 geplant (klimplanten, vaste planten in alle zones, ook S, zone D zaaien, mulch). Verlichting volgt later.
+- Zone S (30 november 2026): loopt over in zone A en B; kies bij het planten welke soorten op de grens komen (zie zone S).
+- Aantallen per soort (koopadvies): voorstel staat klaar, nog te bevestigen.
+- Vogels: kies de plek voor de drink- en badschaal en voor de nestkastjes.
 - De zones zijn uitgezet en de plantvakken zijn gevuld (24 november 2026). De oppervlaktes van 22 oktober 2026 (±27 m²) blijven het uitgangspunt voor mulch en water geven.
 - Verlichting (voorlopig geparkeerd): kies de armatuur (maatwerk of een kant-en-klare lantaarn zoals de Marlow, levering naar Nederland navragen), controleer de Ampoule-lampen en kies laagspanning of 230 V.
 - Schorspad (3 november 2026; het pad ligt er sinds 14 november, de ring van schors om de bomen sinds november): leg vast aan welke zones het pad grenst en wat de lengte en breedte zijn. Reken daarna de hoeveelheid schors (0,05–0,10 m³ per m²) en het doek uit en neem het pad mee in de planning. Doe ook de natte-zandtest met het Jogetex 17/16 (zie *Schorspad*).
