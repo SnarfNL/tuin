@@ -2,37 +2,21 @@
 
 Vijf zones · Drie thema's · Vier seizoenen · Vogels & Bijen
 
-**Vastlegging (sinds 25 november 2026):** de Google Sheet "Tuinapp" is de enige bron van waarheid voor planten, plekken, beplanting, onderhoud en taken; de app leest de Sheet rechtstreeks. Dit bestand is de uitleg en het ontwerp van de achtertuin. Het project Tuin legt een besluit in dezelfde werksessie vast in de Sheet (rijen met locatie `achtertuin`) en werkt dit bestand bij zodat het ermee klopt. De eigenaars werken de Sheet ook zelf bij, met de hand of via de app. `overdracht/wijzigingen.md` wordt niet meer bijgehouden.
+**Vastlegging:** de Google Sheet "Tuinapp" is de enige bron van waarheid voor planten, plekken, beplanting, onderhoud en taken; de app leest de Sheet rechtstreeks. Dit bestand is de uitleg en het ontwerp van de achtertuin: wat er staat of komt, waar, waarom en hoe je het onderhoudt. Wat per plant geldt (beschrijving, scores, sierwaarde per maand, onderhoud, links) en alle taken en open punten staan in de Sheet en de app. De besluiten met datum staan in het besluitenlog in `docs/projectcontext.md`.
 
-**Bijgewerkt 25 november 2026:** de bollen gaan naar najaar 2027 (het vriest al, te laat voor 2026); de druif staat niet in onze tuin maar groeit van het erf van de buren door de schutting; de kabelbuis vervalt (er ligt al een elektrakabel naar het terras bij de kas); de waterhardheid is bekend (7,7 °dH, zacht); de keuze welke soorten in de volle zones komen, maken de eigenaars zelf bij het kopen van de planten.
+**Legenda:** ⏳ = verwachte levensduur korter dan 3 jaar (eenjarig of tweejarig; blijft in het plan, zaait zich meestal uit of moet worden herzaaid) · ⏱ = kortlevend, ongeveer 2–4 jaar (grensgeval; op klei vaak korter, vervang of deel tijdig) · ↑ = klimplant · 🌳 = boom. Seizoensindrukken: 🌸 in bloei · 🍃 mooi blad/structuur · 🫘 bessen/zaad/vrucht · 🌿 groenblijvend. De ⏳-soorten in zone D (Centaurea en de tweejarigen) blijven; eenjarigen worden herzaaid en tweejarigen mogen uitzaaien. De ⏱-soorten blijven ook; in jaar 3–4 (herfst 2029) worden ze gecontroleerd en zo nodig gedeeld of bijgeplant.
 
-**Bijgewerkt 29 november 2026:** de wijnvaten in de achtertuin zijn toegevoegd: een half wijnvat met Servisch klokje (*Campanula poscharskyana*), een half wijnvat met munt en twee hoge wijnvaten met de bermzegges in een emmer (zie *Wijnvaten*).
+**Zonlicht:** volle zon = ongeveer 6 uur of meer directe zon per dag in het groeiseizoen; halfschaduw (in dit plan ook "half-zon") = ongeveer 3–6 uur, vaak ochtend- of avondzon of gefilterd licht; schaduw = minder dan ongeveer 3 uur. Aanname: alleen de tuinkas en zone D hebben meer dan 6 uur zon. De zones A, B en C zitten op 3–6 uur (halfschaduw) en zone S op minder dan 3 uur (schaduw, bevestigd). De esdoorn is weg; eigen inschatting: daardoor kunnen zone A en de tuinkas meer zon krijgen dan hier is aangenomen. De zonuren worden in het groeiseizoen gemeten.
 
-**Bijgewerkt 30 november 2026:** de subsidie is afgerond en uit het plan gehaald. De fasering is besloten: alles wordt in voorjaar 2027 geplant, ook zone S. Zone S loopt over in zone A en B; sommige planten komen op de grens. Voor de vogels komen er een ondiepe drink- en badschaal en 1–2 nestkastjes aan de schaduwmuur in zone S. Zone D krijgt in het eerste jaar water tot de nieuwe planten zijn aangeslagen. Optioneel gaan de krokussen nog in december 2026 de grond in, als er een vorstvrije week komt.
+**Tuinmaten (zijden genummerd volgens de plattegrond):** zijde 1 = 8,50 m, zijde 2 = 2,70 m (1 en 2 samen is de linkerzijkant, 11,2 m), zijde 3 = 3 m (klein deel onderin), zijde 4 = 8,50 m (rechterzijkant), zijde 5 (bovenzijde) = 8,70 m.
 
-**Vervallen (25 november 2026):** de klimroos *Rosa* 'New Dawn' (zone B) en het vergeet-mij-nietje (*Myosotis*, zone D) zijn uit het plan gehaald; in de Sheet staan ze op vervallen. De bermzegge (*Carex divulsa*) staat sinds 29 november 2026 in twee emmers in de hoge wijnvaten (zie *Wijnvaten*). De plantenlijst telt nu 48 soorten. De plantplek en mest per zone zijn hierop bijgewerkt.
+**Oppervlaktes per zone (nagerekend door de eigenaar):** A 4,5 m², B 8 m², C 8 m², D 4 m² en S 2–3 m² (verdeeld over kleinere delen; hierna gerekend met 2,5 m²); samen ±27 m². Mulch en water geven zijn hierop berekend.
 
-**Levensduur:** ⏳ = verwachte levensduur korter dan 3 jaar (eenjarig of tweejarig; blijft in het plan, zaait zich meestal uit of moet worden herzaaid) · ⏱ = kortlevend, ongeveer 2–4 jaar (grensgeval; op klei vaak korter, vervang of deel tijdig). Besluit 18 oktober 2026: de ⏳-soorten in zone D (Centaurea en de tweejarigen) blijven; eenjarigen worden herzaaid en tweejarigen mogen uitzaaien. De ⏱-soorten blijven ook; in jaar 3–4 worden ze gecontroleerd en zo nodig gedeeld of bijgeplant.
+**Tuinkas:** de glazen achthoek op de plattegrond is een tuinkas en blijft staan. De tuinkas hoort bij de achtertuin en dus bij dit plan. De planten in de tuinkas komen in potten, niet in de volle grond; er is nog geen teeltplanning. Planten die in de tuinkas worden opgekweekt of staan, mogen naar de moestuin worden verplaatst; wat er daarna in de moestuin met die planten gebeurt, valt onder het moestuinplan.
 
-**Bollen en vlinderplanten (besloten 14 november 2026):** voor kleur in de vroege lente komen er bollen in de zones A, B, C en D: sneeuwklokje, boerenkrokus, krokus 'Cream Beauty', kievitsbloem, wilde narcis, Oosterse sterhyacint en druifhyacint (de druifhyacint komt terug van de reservelijst). In zone S komt de bosaster (*Aster divaricatus*) voor witte herfstbloei. Als vlinderplanten komen er 3 stuks *Liatris spicata* in zone C (2 'Floristan Violett' en 1 'Floristan Weiß') en 1 aster 'Purple Dome' in zone B. De aantallen bollen per zone staan onder *Bollen per zone*; het zijn eigen schattingen. De bollen gaan in najaar 2027 de grond in (besloten 25 november 2026: voor 2026 te laat door de vorst). Niet gekozen: narcis 'Tête-à-tête' en de paddenlelie (geen Nederlandse bron over bijenwaarde gevonden) en de wilde marjolein (de liatris is ervoor in de plaats gekomen). De plantenlijst telt nu 50 soorten, de reservelijst 16.
+**Grassen:** alle grassen blijven maximaal 60 cm hoog, inclusief pluimen. In D komt *Pennisetum alopecuroides* 'Little Bunny' (±40–45 cm); de bermzegge (*Carex divulsa*) staat in twee emmers in de hoge wijnvaten (zie *Wijnvaten*). *Stipa* staat op de reservelijst; *Briza media* (hartjesgras) is definitief vervallen en komt niet op de reservelijst.
 
-**Kornoelje (besloten 14 november 2026):** de *Cornus florida* 'Rubra' wordt bewust de struikvorm van Directplant ([productpagina](https://www.directplant.nl/amerikaanse-kornoelje-cornus-florida-rubra.html)), geen halfstam. De pagina noemt geen stamvorm of stamomtrek; een productvraag spreekt van "struikvorm, geen boom". Geplant in november 2026 op een zure plantplek (zie *pH-beheer kornoelje*). De krentenboom blijft een halfstam.
-
-**Vervallen soorten (besloten 14 november 2026):** *Phacelia tanacetifolia* (bijenvoer, zone D), *Anemone japonica* (Japanse anemoon, zone A) en *Campsis radicans* (trompetbloem, zone C) zijn uit het plan gehaald, zonder reserveplek. *Allium hollandicum* (sierui, zone B) blijft. De plantenlijst telde daarna 40 soorten.
-
-**Tuinkas:** de glazen achthoek op de plattegrond is een tuinkas en blijft staan (besloten 18 oktober 2026). Het houten frame vervalt. De tuinkas hoort bij de achtertuin en dus bij dit plan. Planten die in de tuinkas worden opgekweekt of staan, mogen wel naar de moestuin worden verplaatst (besloten 24 november 2026). Wat er daarna in de moestuin met die planten gebeurt, valt onder het moestuinplan. De planten in de tuinkas komen in potten, niet in de volle grond (besloten 25 november 2026); er is nog geen teeltplanning.
-
-**Grassen:** alle grassen blijven maximaal 60 cm hoog, inclusief pluimen (besloten 18 oktober 2026). In D komt *Pennisetum alopecuroides* 'Little Bunny' (±40–45 cm); de bermzegge (*Carex divulsa*, stond in A en B) staat sinds 29 november 2026 in twee emmers in de hoge wijnvaten (zie *Wijnvaten*). *Stipa* en *Stipa gigantea* vervallen (zie de reservelijst). *Briza media* (hartjesgras) is definitief vervallen (besloten 22 oktober 2026) en komt niet op de reservelijst.
-
-**Zonlicht:** volle zon = ongeveer 6 uur of meer directe zon per dag in het groeiseizoen; halfschaduw (in dit plan ook "half-zon") = ongeveer 3–6 uur, vaak ochtend- of avondzon of gefilterd licht; schaduw = minder dan ongeveer 3 uur. Aanname 18 oktober 2026: alleen de tuinkas en zone D hebben meer dan 6 uur zon. De zones A, B en C zitten dan op 3–6 uur (halfschaduw) en zone S op minder dan 3 uur (schaduw, bevestigd 18 oktober). Zone C is daarom aangepast van volle zon naar halfschaduw. De uren moeten in het groeiseizoen worden gemeten.
-
-**Esdoorn:** de groene struik (esdoorn) wordt verwijderd (besloten 22 oktober 2026). Eigen inschatting: daardoor kan zone A of de tuinkas meer zon krijgen dan hierboven is aangenomen; meet de zonuren opnieuw nadat de esdoorn weg is.
-
-**Tuinmaten (22 oktober 2026, zijden genummerd volgens de plattegrond):** zijde 1 = 8,50 m, zijde 2 = 2,70 m (1 en 2 samen is de linkerzijkant, 11,2 m), zijde 3 = 3 m (klein deel onderin), zijde 4 = 8,50 m (rechterzijkant), zijde 5 (bovenzijde) = 8,70 m.
-
-**Oppervlaktes per zone (nagerekend door de eigenaar, besloten 22 oktober 2026):** A 4,5 m², B 8 m², C 8 m², D 4 m² en S 2–3 m² (verdeeld over kleinere delen; hierna gerekend met 2,5 m²); samen ±27 m². Dit vervangt de eerdere schatting van 41 m² (A 6, S 4, B 10, C 12, D 9). Irrigatie, mulch en planning zijn hierop herberekend.
-
-**Irrigatie (besloten 22 oktober 2026):** De eigenaar doet in de eerste fases niets met irrigatie. Alle irrigatieplannen (kringen, leidingen, druppelslang, regenton, bomenringen) staan onderaan dit bestand onder *Mogelijk vervolgproject: irrigatie*. In de eerste fases wordt met de hand water gegeven met de tuinslang of gieter; hoeveel per zone staat in de *Onderhoudskalender* onder *Water geven (indicatie per zone)*.
+**Irrigatie:** in de eerste fases is er geen irrigatie. Er wordt met de hand water gegeven met de tuinslang of gieter; hoeveel per zone staat onder *Water geven (indicatie per zone)*. Het uitgewerkte irrigatieplan staat in [`irrigatie.md`](irrigatie.md).
 
 **Plantplek en mest:** per zone staat onder *Plantplek en mest* wat er bij het planten in de grond moet en welke plek de soort nodig heeft (zon, schaduw, wel of geen mest). Lees dat voordat je gaat planten.
 
@@ -54,9 +38,7 @@ Vijf zones · Drie thema's · Vier seizoenen · Vogels & Bijen
 
 ### Zone A — Half-zon · Natuurlijk
 
-**Grondsoort (plan):** 30 cm mengsel: 50% lichte tuinaarde + 30% compost + 20% perliet. Verbetert doorlatendheid, houdt vocht vast.
-
-**Grondverbetering, uitgevoerd (stand 24 november 2026):** het plantvak is licht verhoogd met een rand en gevuld met oude tuingrond (16 november). Of er compost of perliet door is gemengd: onbekend. De kornoelje staat in een eigen zure plantplek met DCM Vivimus Rhodo (zie *pH-beheer kornoelje*). Het plan klopt hier dus niet meer met de uitvoering. Voorgesteld (eigen inschatting): niet opnieuw spitten, maar de grond verbeteren met compost of bladcompost als mulchlaag (december en feb–mrt, zie *Mulchen*), buiten de zure plantplek.
+**Grond:** licht verhoogd plantvak met een rand, gevuld met oude tuingrond. Of er compost of perliet door zit, wordt nog nagegaan. Eigen inschatting: niet opnieuw spitten, maar de grond verbeteren met compost of bladcompost als mulchlaag (december en feb–mrt, zie *Mulchen*), buiten de zure plantplek. De kornoelje staat in een eigen zure plantplek met DCM Vivimus Rhodo (zie *pH-beheer kornoelje*).
 
 | Seizoen | Planten |
 |---|---|
@@ -65,20 +47,18 @@ Vijf zones · Drie thema's · Vier seizoenen · Vogels & Bijen
 | 🍂 Herfst | Liriope muscari (leliegras), Heuchera (blad), 🌳 Cornus florida (boom: herfstkleur + bessen) |
 | ❄️ Winter | Helleborus orientalis (enkelbloemig), Galanthus nivalis (sneeuwklokje, feb–mrt), Crocus tommasinianus (boerenkrokus, feb–mrt), Heuchera (groenblijvend), Liriope muscari (groenblijvend), 🌳 Cornus florida (boom: etagevertakking) |
 
-**🌳 Boom:** *Cornus florida 'Rubra'* (Amerikaanse kornoelje), struikvorm (Directplant, geen halfstam).
+**🌳 Boom:** *Cornus florida 'Rubra'* (Amerikaanse kornoelje), struikvorm (Directplant, geen halfstam); zie *Bomen*.
 
-**📍 Plantplek en mest zone A** (bijgewerkt 25 november 2026; per soort ook in de Sheet, kolom *grondwens*):
-- **Mest:** geen extra mest in zone A. Het geplande mengsel (tuinaarde, compost, perliet) is niet uitgevoerd; de oude tuingrond wordt verbeterd met een mulchlaag van compost of bladcompost (december en feb–mrt), buiten de zure plantplek van de kornoelje.
-- **Kornoelje:** staat sinds november 2026 in een eigen zure plantplek met DCM Vivimus Rhodo, met boomsteun en een ring van schors. Geen kalk en geen kalkhoudend materiaal in de buurt, geen verse mest, regenwater geven (zie *pH-beheer kornoelje*). Bescherm tegen felle middagzon en droge wind.
+**📍 Plantplek en mest zone A** (per soort ook in de Sheet, kolom *grondwens*):
+- **Mest:** geen extra mest in zone A. De oude tuingrond wordt verbeterd met een mulchlaag van compost of bladcompost (december en feb–mrt), buiten de zure plantplek van de kornoelje.
+- **Kornoelje:** staat in een eigen zure plantplek met DCM Vivimus Rhodo, met boomsteun en een ring van schors. Geen kalk en geen kalkhoudend materiaal in de buurt, geen verse mest, regenwater geven (zie *pH-beheer kornoelje*). Bescherm tegen felle middagzon en droge wind.
 - Vaste planten (Astrantia, Geranium, Heuchera, Aquilegia, Liriope, *Helleborus orientalis*): op de halfschaduwplekken, zonder extra mest. Astrantia wil vochtige grond; Liriope en Heuchera zijn tolerant.
 - *Digitalis* en *Aquilegia* zaaien zich uit; geen mest, anders worden ze te lang en vallen ze om.
 - **Bollen (najaar 2027):** sneeuwklokje, boerenkrokus en kievitsbloem tussen de vaste planten, zonder mest. De kievitsbloem komt op de vochtigste, licht beschaduwde plek. Plant de bollen buiten de zure plantplek van de kornoelje, zodat daar later niet gegraven hoeft te worden (eigen opmerking).
 
 ### Zone B — Half-zon · Klimplanten muur · Landelijk
 
-**Grondsoort (plan):** 60% potgrond/compost, 30% lichte klei, 10% organische mest. Muren zijn droog — extra compost essentieel.
-
-**Grondverbetering, uitgevoerd (stand 24 november 2026):** licht verhoogd plantvak met rand, gevuld met oude tuingrond (16 november); op 18 november was de verwachting dat ook B nog met tuinaarde wordt aangevuld. Of er compost, potgrond of organische mest door is gemengd: onbekend. Het plan klopt hier dus niet meer met de uitvoering. Voorgesteld (eigen inschatting): compost als mulchlaag (december en feb–mrt) en de organische mest alleen in het plantgat van de kamperfoelie.
+**Grond:** licht verhoogd plantvak met een rand, gevuld met oude tuingrond. Of er compost, potgrond of organische mest door zit, wordt nog nagegaan. De muurgrond is droog en arm. Eigen inschatting: compost als mulchlaag (december en feb–mrt) en de organische mest alleen in het plantgat van de kamperfoelie.
 
 | Seizoen | Planten |
 |---|---|
@@ -89,8 +69,8 @@ Vijf zones · Drie thema's · Vier seizoenen · Vogels & Bijen
 
 **🌿 Klimplanten muur:** Lonicera periclymenum, Trachelospermum jasminoides (geurig, semi-evergreen; tegen de beschutte woningmuur).
 
-**📍 Plantplek en mest zone B** (bijgewerkt 25 november 2026; per soort ook in de Sheet, kolom *grondwens*):
-- **Mest:** zone B is de **enige zone waar organische mest mag**; de muurgrond is droog en arm. Het geplande mengsel (met 10% organische mest) is niet uitgevoerd: B is gevuld met oude tuingrond. Daarom alleen wat organische mest in het plantgat van de kamperfoelie, en verder compost als mulchlaag (december en feb–mrt).
+**📍 Plantplek en mest zone B** (per soort ook in de Sheet, kolom *grondwens*):
+- **Mest:** zone B is de **enige zone waar organische mest mag**; de muurgrond is droog en arm. Alleen wat organische mest in het plantgat van de kamperfoelie, en verder compost als mulchlaag (december en feb–mrt).
 - Klimplanten (kamperfoelie en sterjasmijn): minimaal 30–40 cm van de muur, met de plantkuil iets schuin naar de muur.
 - *Lonicera* (kamperfoelie): rijke grond, wortels koel en vochtig houden (mulch, voet in de schaduw); wat organische mest in het plantgat.
 - *Trachelospermum* (sterjasmijn): tegen de beschutte, zonnigste woningmuur; liever geen extra mest, wel goed gedraineerd.
@@ -101,9 +81,7 @@ Vijf zones · Drie thema's · Vier seizoenen · Vogels & Bijen
 
 ### Zone C — Half-zon · Klimplanten · Landelijk
 
-**Grondsoort (plan):** 40% scherp zand + 30% compost door kleibodem. Klimplanten minimaal 60 cm diep planten.
-
-**Grondverbetering, uitgevoerd (stand 24 november 2026):** licht verhoogd plantvak met rand; zand bovenop de klei, aangevuld met tuinaarde (eerste levering 1,5 m³ besteld op 18 november; voor C, D en B samen werd 2–2,5 m³ verwacht). Of er compost door is gemengd: onbekend. Het zand ligt op de klei in plaats van erdoor. Eigen inschatting: op de overgang van zand naar klei kan water blijven staan; plant *Liatris*, *Aster amellus* en *Salvia nemorosa* daarom iets verhoogd, zoals hieronder al staat.
+**Grond:** licht verhoogd plantvak met een rand; zand bovenop de klei, aangevuld met tuinaarde. Of er compost door zit, wordt nog nagegaan. Het zand ligt op de klei in plaats van erdoor. Eigen inschatting: op de overgang van zand naar klei kan water blijven staan; plant *Liatris*, *Aster amellus* en *Salvia nemorosa* daarom iets verhoogd, zoals hieronder staat. Klimplanten minimaal 60 cm diep planten.
 
 | Seizoen | Planten |
 |---|---|
@@ -112,11 +90,11 @@ Vijf zones · Drie thema's · Vier seizoenen · Vogels & Bijen
 | 🍂 Herfst | Sedum 'Herbstfreude', Rudbeckia, Aster amellus (Bergaster), 🌳 Amelanchier lamarckii (boom: herfstkleur) |
 | ❄️ Winter | Echinacea (zaadhoofden) ⏱, Crocus tommasinianus (boerenkrokus, feb–mrt), Crocus chrysanthus 'Cream Beauty' (feb–mrt), 🌳 Amelanchier lamarckii (boom: silhouet) |
 
-**🌿 Klimplanten zone C:** Clematis 'Ville de Lyon'. Boom: *Amelanchier lamarckii*. *Vitis vinifera* is op 22 oktober 2026 verplaatst naar zone D (de druif van de buren die door de schutting groeit, zie zone D). De pergola vervalt. Besloten: de klimmers krijgen rankdraden of een rooster op de muur (zie *Planning & stappen*, stap 9).
+**🌿 Klimplanten zone C:** Clematis 'Ville de Lyon', op rankdraden of een rooster op de muur (geen pergola). Boom: *Amelanchier lamarckii*; zie *Bomen*.
 
-**📍 Plantplek en mest zone C** (bijgewerkt 25 november 2026; per soort ook in de Sheet, kolom *grondwens*):
+**📍 Plantplek en mest zone C** (per soort ook in de Sheet, kolom *grondwens*):
 - **Mest:** geen mest in zone C. Compost alleen als mulchlaag en in het plantgat van de Clematis; rond Aster, Salvia en Liatris geen compost.
-- *Aster amellus* (Bergaster) en *Salvia nemorosa* (steppesalie) komen op de **zonnigste plek, midden in de tuin** (besloten 22 oktober 2026; de eigenaar zorgt dat ze daar komen). Beide willen zon en goed gedraineerde grond (RHS). Geen mest en geen dikke laag compost eromheen: ze bloeien beter en blijven steviger op schrale tot matig voedselrijke grond. Plant ze met de plantkuil iets verhoogd: het zand ligt op de klei in plaats van erdoor, en op de overgang kan water blijven staan (eigen inschatting).
+- *Aster amellus* (Bergaster) en *Salvia nemorosa* (steppesalie) komen op de **zonnigste plek, midden in de tuin** (de eigenaar zorgt dat ze daar komen). Beide willen zon en goed gedraineerde grond (RHS). Geen mest en geen dikke laag compost eromheen: ze bloeien beter en blijven steviger op schrale tot matig voedselrijke grond. Plant ze met de plantkuil iets verhoogd: het zand ligt op de klei in plaats van erdoor, en op de overgang kan water blijven staan (eigen inschatting).
 - **Liatris spicata:** 3 stuks (2 'Floristan Violett', 1 'Floristan Weiß') op de zonnige kant van zone C, bij Aster en Salvia. Plantago noemt zon of halfzon en alle grondsoorten; de RHS noemt volle zon en goed gedraineerde grond. Hij verdraagt geen natte winterbodem (Tuinzaden.eu) en kan in zware grond wegrotten (Gardenia): plant hem iets verhoogd, zonder compost tegen de kroon en zonder mest. Planten in april–mei.
 - *Echinacea*, *Sedum*, *Rudbeckia* en *Nepeta*: op de overige plekken in C; ze zijn minder kritisch. Voor Echinacea en Sedum een dunnere compostlaag.
 - *Clematis*: plantgat minimaal 60 cm diep, wat compost in de plantkuil, geen verse mest. De voet in de schaduw (laag plantmateriaal ervoor).
@@ -124,9 +102,7 @@ Vijf zones · Drie thema's · Vier seizoenen · Vogels & Bijen
 
 ### Zone D — Volle zon · Jardin Sauvage
 
-**Grondsoort (plan):** 40% grof zand door klei. Geen extra mest — wilde planten bloeien beter in schrale, goed gedraineerde grond.
-
-**Grondverbetering, uitgevoerd (stand 24 november 2026):** licht verhoogd plantvak met rand; zand bovenop de klei, aangevuld met tuinaarde. Het kleine ronde vak bij de stenen hoort ook bij D. Eigen inschatting: tuinaarde is voedselrijker dan de schrale grond die het plan voor D wil. Houd daarom vast aan geen mest en geen compost, en gebruik rond lavendel, Anijsnetel en Pennisetum grof zand of split als toplaag (zie *Mulchen*).
+**Grond:** licht verhoogd plantvak met een rand; zand bovenop de klei, aangevuld met tuinaarde. Het kleine ronde vak bij de stenen hoort ook bij D. Wilde planten bloeien beter in schrale, goed gedraineerde grond. Eigen inschatting: tuinaarde is voedselrijker dan die schrale grond. Houd daarom vast aan geen mest en geen compost, en gebruik rond lavendel, Anijsnetel en Pennisetum grof zand of split als toplaag (zie *Mulchen*).
 
 | Seizoen | Planten |
 |---|---|
@@ -135,18 +111,16 @@ Vijf zones · Drie thema's · Vier seizoenen · Vogels & Bijen
 | 🍂 Herfst | Verbena bonariensis ⏱, ↑ Vitis vinifera (druiven; groeit van het erf van de buren door de schutting), Pennisetum alopecuroides 'Little Bunny' (pluimen) |
 | ❄️ Winter | Crocus tommasinianus (boerenkrokus, feb–mrt), Crocus chrysanthus 'Cream Beauty' (feb–mrt), Pennisetum (siergras), ↑ Vitis vinifera (kale ranken) |
 
-**📍 Plantplek en mest zone D** (bijgewerkt 25 november 2026; per soort ook in de Sheet, kolom *grondwens*):
+**📍 Plantplek en mest zone D** (per soort ook in de Sheet, kolom *grondwens*):
 - **Mest:** geen mest en geen compostmulch in zone D; schrale, goed gedraineerde grond is de bedoeling. Er ligt zand op de klei met tuinaarde erop, en tuinaarde is voedselrijker dan het plan wil (eigen inschatting); houd daarom vast aan geen mest en geen compost. Dat geldt voor lavendel, Agastache, Knautia, Verbena, Echium, Centaurea en Pennisetum.
 - Lavendel, Agastache en *Pennisetum* 'Little Bunny': grof zand of split rond de plantenhals, zodat die droog blijft. 'Little Bunny' goed gedraineerd planten en in de winter droog mulchen (grensgeval winterhard, RHS).
 - *Centaurea cyanus* (korenbloem): direct zaaien op kale, schrale grond in de volle zon (RHS: volle zon, vochtige maar goed gedraineerde, liefst arme grond). Niet bemesten, anders veel blad en weinig bloei. Niet zaaien op de plekken waar de bollen staan.
-- *Vitis vinifera* (druif): **staat niet in onze tuin**. De druif staat op het erf van de buurman en groeit door de schutting heen (eigenaar, 25 november 2026). Hij wordt dus niet geplant, en krijgt van onze kant geen compost, mulch of water. Wat aan onze kant van de schutting groeit, snoeien we zelf (wintersnoei dec–jan, niet in maart: hij bloedt) en leiden we langs rankdraden op de schutting. De schutting staat op het zuiden (eigenaar, 22 oktober 2026).
+- *Vitis vinifera* (druif): **staat niet in onze tuin**. De druif staat op het erf van de buurman en groeit door de schutting heen. Hij wordt dus niet geplant, en krijgt van onze kant geen compost, mulch of water. Wat aan onze kant van de schutting groeit, snoeien we zelf (wintersnoei dec–jan, niet in maart: hij bloedt) en leiden we langs rankdraden op de schutting. De schutting staat op het zuiden.
 - **Bollen (najaar 2027):** boerenkrokus, krokus 'Cream Beauty' en druifhyacint tussen de vaste planten, zonder mest. De druifhyacint kan zich uitbreiden (eigen inschatting): houd hem in de gaten, want zone D is al vol.
 
 ### Zone S — Schaduw · Klimplanten muur · Jardin Sauvage
 
-**Grondsoort (plan):** 50% blad- of tuincompost toevoegen. Humusrijke, vochtige grond. Mulch jaarlijks met bladcompost. Geen drainage-zand.
-
-**Grondverbetering, uitgevoerd (stand 24 november 2026):** licht verhoogd plantvak met rand, gevuld met oude tuingrond (16 november). Of er bladcompost door is gemengd: onbekend. Het plan klopt hier dus niet meer met de uitvoering. Voorgesteld (eigen inschatting): bladcompost als mulchlaag in december (stap 8) en daarna jaarlijks, zodat de grond humusrijker wordt zonder te spitten.
+**Grond:** licht verhoogd plantvak met een rand, gevuld met oude tuingrond. Of er bladcompost door zit, wordt nog nagegaan. Humusrijke, vochtige grond is de bedoeling, zonder drainagezand. Eigen inschatting: bladcompost als mulchlaag in december en daarna jaarlijks, zodat de grond humusrijker wordt zonder te spitten.
 
 | Seizoen | Planten |
 |---|---|
@@ -157,17 +131,17 @@ Vijf zones · Drie thema's · Vier seizoenen · Vogels & Bijen
 
 **🌿 Klimplanten schaduwmuur:** Hydrangea anomala petiolaris (bloeit in diepe schaduw), Hedera helix (klimop, klimmende vorm).
 
-**📍 Plantplek en mest zone S** (bijgewerkt 25 november 2026; per soort ook in de Sheet, kolom *grondwens*):
-- **Mest:** **geen zand en geen kunstmest**; de plek moet humusrijk en vochtig zijn (minder dan 3 uur zon). Het geplande mengsel (50% bladcompost) is niet uitgevoerd: S is gevuld met oude tuingrond. Maak de grond humusrijker met een mulchlaag van bladcompost in december en daarna jaarlijks; niet dikker dan nodig, want een dikke laag trekt slakken aan.
+**📍 Plantplek en mest zone S** (per soort ook in de Sheet, kolom *grondwens*):
+- **Mest:** **geen zand en geen kunstmest**; de plek moet humusrijk en vochtig zijn (minder dan 3 uur zon). Maak de grond humusrijker met een mulchlaag van bladcompost in december en daarna jaarlijks; niet dikker dan nodig, want een dikke laag trekt slakken aan.
 - Varens (*Dryopteris*), Astilbe en Primula op de vochtigste plekken, niet tegen de droge muurvoet. Astilbe mag niet uitdrogen.
 - *Hydrangea petiolaris* en *Hedera*: klimplanten 30–40 cm van de muur; de eerste twee jaar goed water geven zodat ze aanslaan.
-- *Sarcococca* en *Helleborus niger*: bij het pad of de ingang, zodat de wintergeur te ruiken is.
+- *Sarcococca* (gekozen: *S. hookeriana* var. *humilis*) en *Helleborus niger*: bij het pad of de ingang, zodat de wintergeur te ruiken is.
 - **Bosaster:** 1–2 planten *Aster divaricatus* voor witte bloei in augustus–oktober. Ebben noemt hem geschikt voor halfschaduw en waardevol voor bijen en vlinders; Arjan Schepers noemt hem voor halfschaduw en schaduw.
-- **Wilde hyacint (najaar 2027):** bollen tussen de vaste planten, zonder mest; ±15 (besloten 30 november 2026).
-- **Grens met A en B (30 november 2026):** zone S telt 10 soorten op 2–3 m², maar loopt over in zone A en B. Sommige planten komen daarom op de grens. Eigen inschatting: *Sarcococca*, *Helleborus niger* en *Pulmonaria* verdragen ook halfschaduw en passen daar het best.
-- **Nestkastjes (30 november 2026):** 1–2 nestkastjes aan de schaduwmuur, bijvoorbeeld voor pimpelmezen. Ophangen in december–januari en elk jaar in oktober schoonmaken (zie *Vogel-tips*).
+- **Wilde hyacint (najaar 2027):** bollen tussen de vaste planten, zonder mest; ±15.
+- **Grens met A en B:** zone S telt 10 soorten op 2–3 m², maar loopt over in zone A en B. Sommige planten komen daarom op de grens. Eigen inschatting: *Sarcococca*, *Helleborus niger* en *Pulmonaria* verdragen ook halfschaduw en passen daar het best.
+- **Nestkastjes:** 1–2 nestkastjes aan de schaduwmuur, bijvoorbeeld voor pimpelmezen. Ophangen in december–januari en elk jaar in oktober schoonmaken (zie *Vogel-tips*).
 
-### Aantallen per soort (koopadvies, besloten 30 november 2026)
+### Aantallen per soort (koopadvies)
 
 Eigen schatting van Claude, ongeveer 4–6 vaste planten per m², met ruimte voor de bomen en het zaaisel; door de eigenaar akkoord bevonden. De aantallen staan ook in de Sheet (tabblad *Beplanting*, kolom *aantal*). Controleer de plantafstanden bij het uitzetten.
 
@@ -178,6 +152,7 @@ Eigen schatting van Claude, ongeveer 4–6 vaste planten per m², met ruimte voo
 | C (8 m²) | Clematis 1, zonnehoed 5, kattenkruid 3, Rudbeckia 5, bergaster 3, steppesalie 5, hemelsleutel 3, liatris 3 |
 | D (4 m²) | lavendel 3, Knautia 2, ijzerhard 3, Anijsnetel 2, 'Little Bunny' 2; korenbloem en slangenkruid uit zaad |
 | S (2,5 m² en de grens met A en B) | klimhortensia 1, klimop 1, varen 2, Astilbe 2, sleutelbloem 3, bosaster 1; op de grens: kerstroos (*Helleborus niger*) 1, longkruid 2, *Sarcococca* 1; wilde hyacint ±15 (najaar 2027) |
+
 
 ### Bollen per zone (besloten 14 november 2026)
 
