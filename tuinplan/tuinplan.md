@@ -34,7 +34,7 @@ Vijf zones · Drie thema's · Vier seizoenen · Vogels & Bijen
 - 🍃 **Natuurlijk** — Zachte borders met vaste planten. Textuur, structuur en sereniteit. Heuchera als kleuraccent. Zone A.
 - 🌾 **Jardin Sauvage** — Wilde schoonheid, veel inheemse en wilde soorten, zaadhoofden. Paradijs voor bijen en vogels. Zones D en S.
 
-## Zones — Planten & Grondsoort
+## Zones — planten en grond
 
 ### Zone A — Half-zon · Natuurlijk
 
@@ -154,36 +154,20 @@ Eigen schatting van Claude, ongeveer 4–6 vaste planten per m², met ruimte voo
 | S (2,5 m² en de grens met A en B) | klimhortensia 1, klimop 1, varen 2, Astilbe 2, sleutelbloem 3, bosaster 1; op de grens: kerstroos (*Helleborus niger*) 1, longkruid 2, *Sarcococca* 1; wilde hyacint ±15 (najaar 2027) |
 
 
-### Bollen per zone (besloten 14 november 2026)
-
-De aantallen zijn een eigen schatting van Claude, geen bronwaarde. De bloeikleuren komen uit eigen kennis, behalve waar een bron is genoemd. **Verschoven naar najaar 2027 (besloten 25 november 2026):** het vriest al, dus voor 2026 zijn we te laat. Alle bollen, ook *Allium hollandicum* en de wilde hyacint, gaan in september tot half december 2027 de grond in; sneeuwklokje en kievitsbloem zo vroeg mogelijk in dat venster. Bestel ze in de zomer van 2027 en pas de aantallen dan aan. **Optioneel (30 november 2026):** komt er begin december 2026 nog een vorstvrije week, dan kunnen de krokussen alsnog de grond in. Lentebollen kunnen tot half december worden geplant, op een dag en nacht dat het niet vriest ([Gamma](https://www.gamma.nl/klusadvies/a/bloembollen-planten)).
-
-| Zone | Bollen (aantal) | Kleur en bloei |
-|---|---|---|
-| A | Sneeuwklokje ±30, boerenkrokus ±30, kievitsbloem ±15–20 | Wit (feb–mrt), lila (feb–mrt), paars geblokt (apr–mei) |
-| B | Boerenkrokus ±25, krokus 'Cream Beauty' ±25, wilde narcis ±15 | Lila (feb–mrt), crèmegeel (feb–mrt), geel (mrt–apr) |
-| C | Boerenkrokus ±25, krokus 'Cream Beauty' ±25, Oosterse sterhyacint ±30, wilde narcis ±15 | Lila (feb–mrt), crèmegeel (feb–mrt), blauw (mrt–apr), geel (mrt–apr) |
-| D | Boerenkrokus ±15, krokus 'Cream Beauty' ±15, druifhyacint ±30 | Lila (feb–mrt), crèmegeel (feb–mrt), blauw (apr–mei) |
-| S | Wilde hyacint ±15 (besloten 30 november 2026) | Blauw (apr–mei) |
-
-Totaal ongeveer 295–300 bollen: boerenkrokus ±95, krokus 'Cream Beauty' ±65, sneeuwklokje ±30, kievitsbloem ±15–20, wilde narcis ±30, Oosterse sterhyacint ±30 en druifhyacint ±30, plus de sierui (B) ±10 en de wilde hyacint (S) ±15.
-
-Bronnen: [Ebben – boerenkrokus](https://www.ebben.nl/nl/treeebb/crtomass-crocus-tommasinianus/pdf), [Ebben – gele krokus](https://ebben.nl/nl/treeebb/crchrysa-crocus-chrysanthus/pdf), [Nijssen – 'Cream Beauty'](https://www.nijssenbulbs.com/crocus-voorjaarsbloeiend/460-13558-crocus-chrysanthus-cream-beauty-460.html), [WUR Bijenhouden – krokussen en sneeuwklokjes](https://library.wur.nl/ojs/index.php/bijenhouden/article/download/13803/13352/13710), [Stad en Groen – bloembollen](https://stad-en-groen.nl/upload/artikelen/sg120bloembollen.pdf), [Groei & Bloei – Bollen voor bijen](https://UDEN.GROEI.NL/fileadmin/Afdelingen/afdeling_uden/Allerlei/PDF/Bollen_voor_bijen.pdf), [Vroege Vogels – kievitsbloem](https://www.bnnvara.nl/vroegevogels/artikelen/hangend-klokje-van-de-wilde-kievitsbloem-nationale-bloem-verkiezing), [Max Vandaag – bolgewasjes](https://www.maxvandaag.nl/?p=24489), [BNNVARA – Oosterse sterhyacint](https://bnnvara.nl/community/fotos/planten/oosterse-sterhyacint/357779), [Plukkers – druifhyacint](https://plukkers.com/en/products/muscari-blauwe-druifjes-armeniacum-bio), [Landelijke Gilden – wilde narcis](https://landelijkegilden.be/media/4218/download).
-
 ## Bomen
 
-### Amerikaanse kornoelje — *Cornus florida* 'Rubra' (Zone A · Half-zon · Natuurlijk) — Struikvorm (Directplant)
+### Amerikaanse kornoelje — *Cornus florida* 'Rubra' (Zone A · Half-zon · Natuurlijk) — Struikvorm
 
-- **Hoogte:** ±5 m volgens Directplant: groeit eerst in de hoogte, wordt later rond en groeit langzaam (eerder geschat op 4–7 m)
-- **Vorm:** struikvorm uit het assortiment van Directplant, bewust gekozen op 14 november 2026 in plaats van de halfstam van 22 oktober. Directplant noemt geen stamhoogte of stamomtrek. Een struikvorm heeft takken vanaf de grond: houd rekening met de afstand tot het pad of laat hem opsnoeien (eigen opmerking). Maat nog te kiezen: potplanten van 60/80 tot 250/300 cm, of uit volle grond 100/125 en 125/150 cm ([Directplant](https://www.directplant.nl/amerikaanse-kornoelje-cornus-florida-rubra.html)).
-- **Plantmoment:** potplant het hele jaar, volle grond oktober tot april (Directplant). **Geplant in november 2026** (na 21 november) op een zure plantplek met DCM Vivimus Rhodo, met boomsteun en een ring van schors. De grond op die plek meet pH 7 en bruiste bij de azijntest (vrije kalk), daarom geen zwavel maar een zure plantplek (zie *pH-beheer kornoelje*).
+- **Hoogte:** ±5 m volgens Directplant: groeit eerst in de hoogte, wordt later rond en groeit langzaam
+- **Vorm:** struikvorm van Directplant ([productpagina](https://www.directplant.nl/amerikaanse-kornoelje-cornus-florida-rubra.html)), geen halfstam. Een struikvorm heeft takken vanaf de grond: houd de afstand tot het pad in de gaten of laat hem opsnoeien (eigen opmerking).
+- **Geplant:** november 2026, op een zure plantplek met DCM Vivimus Rhodo, met boomsteun en een ring van schors. De grond op die plek meet pH 7 en bruiste bij de azijntest (vrije kalk), daarom een zure plantplek (zie *pH-beheer kornoelje*).
 - **Lente:** 🌸 Indrukwekkende grote witte of roze schutbladeren rond kleine bloemknopjes
 - **Zomer:** Frisgroen blad met sierlijke, licht golvende randen
 - **Herfst:** 🍁 Diep wijnrode tot purperen herfstkleur + glanzend rode bessen
 - **Winter:** Horizontale etagevertakking met opvallende knoppen
-- **Bijen:** 2 (e) — niet in de drachtplantenlijst van Imkerpedia; Ebben noemt bijen (zie *Alle planten*)
+- **Bijen:** 2 (e) — niet in de drachtplantenlijst van Imkerpedia; Ebben noemt bijen
 - **Vogels:** 5 (e) — Ebben noemt vogels en rode vruchten
-- **Grond:** Zuur tot neutraal, humusrijk, vochthoudend maar goed doorlatend (geen kalk). De pH wordt zelf op de juiste waarde gebracht en bijgehouden, zodat de boom goed aanslaat (besloten 22 oktober 2026).
+- **Grond:** Zuur tot neutraal, humusrijk, vochthoudend maar goed doorlatend (geen kalk). De pH van de plantplek wordt zelf bijgehouden, zodat de boom goed aanslaat.
 - **Tip:** Bescherm tegen felle middagzon en droge wind om bladverbranding te voorkomen
 - **Mest:** Directplant adviseert in het voorjaar bemesten met siertuinmeststof. In dit plan geen verse mest in het plantgat en geen kalkhoudende meststof (zie *pH-beheer kornoelje*).
 - **Wikipedia:** https://en.wikipedia.org/wiki/Cornus_florida
@@ -191,34 +175,49 @@ Bronnen: [Ebben – boerenkrokus](https://www.ebben.nl/nl/treeebb/crtomass-crocu
 ### Krentenboom — *Amelanchier lamarckii* (Zone C · Half-zon · Landelijk) — Half stam
 
 - **Hoogte:** 4–6 m (snoeibaar)
-- **Vorm:** halfstam (besloten 22 oktober 2026). Meerstammig en hoogstam zijn niet gekozen.
-- **Plantmoment:** half november tot eind april (kluitboom; niet bij vorst of op natte klei) (besloten 22 oktober 2026). **Geplant op 21 november 2026**, in de volle grond, met boomsteun en een ring van schors. Stamomtrek 12–14 cm volgens het label.
+- **Vorm:** halfstam. Meerstammig en hoogstam zijn niet gekozen.
+- **Geplant:** 21 november 2026, in de volle grond, met boomsteun en een ring van schors. Stamomtrek 12–14 cm volgens het label. Kluitbomen kunnen van half november tot eind april worden geplant, niet bij vorst of op natte klei.
 - **Lente:** Wolken witte bloesem, koperrood jong blad
 - **Zomer:** Zoete bessen (juni–juli)
 - **Herfst:** Spectaculaire oranje-rode herfstkleur
 - **Winter:** Elegant vertakt silhouet
-- **Bijen:** 2 — Imkerpedia N2/P2 (waardering voor de honingbij; zie *Alle planten*)
+- **Bijen:** 2 — Imkerpedia N2/P2 (waardering voor de honingbij)
 - **Vogels:** 5 (e) — bessen; Ebben: "vogels zijn er verzot op"
 - **Grond:** Klei + compost, licht vochtig prima
 - **Wikipedia:** https://nl.wikipedia.org/wiki/Amelanchier_lamarckii
 
 ### pH-beheer kornoelje (zone A)
 
-Besloten 22 oktober 2026: de pH van de plantplek wordt zelf op de juiste waarde gebracht en bijgehouden, zodat de kornoelje goed aanslaat. Alleen de kornoelje krijgt pH-beheer; de krentenboom is aanpasbaar en krijgt geen correctie. Het blijvend verlagen van de pH van kalkrijke klei lukt nauwelijks (zwavel werkt slecht op kalkrijke grond), daarom gaat het om de plantplek.
+De pH van de plantplek wordt zelf bijgehouden, zodat de kornoelje goed aanslaat. Alleen de kornoelje krijgt pH-beheer; de krentenboom is aanpasbaar en krijgt geen correctie. Het blijvend verlagen van de pH van kalkrijke klei lukt nauwelijks (zwavel werkt slecht op kalkrijke grond). De grond meet pH 7 met vrije kalk (zelf gemeten, niet door een bodemlab), daarom staat de kornoelje in een zure plantplek met DCM Vivimus Rhodo.
 
-- **Streefwaarde:** pH 5,5–6,5 (voorstel van Claude, akkoord 22 oktober 2026). De bronnen lopen uiteen: 5,0–6,5 volgens de Univ. of Tennessee en 6,1–7,4 volgens Ebben.
-1. **Meten vóór het bestellen:** 3–4 monsters in zone A op 15–25 cm diepte, bij voorkeur door een bodemlab (pH én kalkgehalte), nadat de tegels weg zijn (31 oktober). Eigen aanname, geen bron: de laag onder de tegels kan kalkhoudend zijn door zand of cementresten.
-2. **Beslissen op de uitkomst:** tot pH 6,5 en geen vrije kalk: niets aanpassen, alleen bijhouden. pH 6,5–7,0 zonder kalk: zwavel is mogelijk (stap 3). Boven pH 7,0 of kalkrijk: geen zwavel, maar een zure plantplek van circa 1 m doorsnee en 40–50 cm diep (maat is eigen schatting) met bladcompost of schorscompost, en geen kalkhoudend materiaal in zone A.
-3. **Zwavel (alleen als de uitkomst dat toelaat):** circa 30 g/m² per pH-eenheid in niet-kalkrijke grond (±300 kg/ha), door de bovenste laag mengen, 2–3 maanden wachten en opnieuw meten. Het werkt traag, zeker in de winter.
-4. **Water en mulch:** geef bij voorkeur regenwater uit de ton (hard water verhoogt de pH). De waterhardheid is 7,7 °dH, zacht (opgegeven door de eigenaar, 25 november 2026). Eigen inschatting: zacht kraanwater verhoogt de pH van de plantplek weinig, dus als de ton leeg is, is kraanwater een goed alternatief. Mulch met 5–10 cm schors of bladcompost in een ring, vrij van de stam.
-5. **Bijhouden:** meten op dezelfde plekken in voorjaar en najaar in de eerste twee jaar, daarna jaarlijks, en de waarden noteren. Gele bladeren met groene nerven wijzen op een te hoge pH; gebruik dan een ijzerchelaat van het type EDDHA (EDTA werkt niet boven pH 7).
-6. **Plantmoment:** de kornoelje wordt pas geplant als de pH op de streefwaarde zit. **Uitgevoerd (november 2026):** de meting gaf pH 7 en vrije kalk (de grond bruiste bij een azijntest; zelf gemeten, niet door een bodemlab). Volgens stap 2 is daarom geen zwavel gebruikt, maar een zure plantplek gemaakt met DCM Vivimus Rhodo, en de kornoelje is daarin geplant. Meet in het voorjaar de pH van de plantplek zelf (stap 5).
+- **Streefwaarde:** pH 5,5–6,5 (voorstel van Claude, akkoord van de eigenaar). De bronnen lopen uiteen: 5,0–6,5 volgens de Univ. of Tennessee en 6,1–7,4 volgens Ebben.
+- **Bijhouden:** meet de pH van de plantplek op dezelfde plekken in voorjaar en najaar in de eerste twee jaar (2027 en 2028), daarna jaarlijks, en noteer de waarden. Gele bladeren met groene nerven wijzen op een te hoge pH; gebruik dan een ijzerchelaat van het type EDDHA (EDTA werkt niet boven pH 7).
+- **Water:** geef bij voorkeur regenwater uit de ton (hard water verhoogt de pH). De waterhardheid is 7,7 °dH, zacht. Eigen inschatting: zacht kraanwater verhoogt de pH van de plantplek weinig, dus als de ton leeg is, is kraanwater een goed alternatief.
+- **Mulch:** 5–10 cm schors of bladcompost in een ring, vrij van de stam.
+- **Rondom:** geen kalk of kalkhoudend materiaal in zone A en geen verse mest. Plant geen bollen in de zure plantplek, zodat daar later niet gegraven hoeft te worden.
 
 Bronnen: [Cropaia – How to lower soil pH](https://cropaia.com/blog/how-to-lower-soil-ph/), [Univ. of Tennessee – Desired pH range list](https://plantsciences.tennessee.edu/wp-content/uploads/sites/25/2021/10/Desired-pH-Range-List.pdf), [Ebben – Cornus florida f. rubra](https://ebben.nl/nl/treeebb/cofrubra-cornus-florida-f-rubra/pdf).
 
+## Bollen per zone (najaar 2027)
+
+De aantallen zijn een eigen schatting van Claude, geen bronwaarde. De bloeikleuren komen uit eigen kennis, behalve waar een bron is genoemd. Alle bollen, ook *Allium hollandicum* en de wilde hyacint, gaan in september tot half december 2027 de grond in; sneeuwklokje en kievitsbloem zo vroeg mogelijk in dat venster. Bestel ze in de zomer van 2027 en pas de aantallen dan aan. **Optioneel:** komt er begin december 2026 nog een vorstvrije week, dan kunnen de krokussen alsnog de grond in. Lentebollen kunnen tot half december worden geplant, op een dag en nacht dat het niet vriest ([Gamma](https://www.gamma.nl/klusadvies/a/bloembollen-planten)).
+
+| Zone | Bollen (aantal) | Kleur en bloei |
+|---|---|---|
+| A | Sneeuwklokje ±30, boerenkrokus ±30, kievitsbloem ±15–20 | Wit (feb–mrt), lila (feb–mrt), paars geblokt (apr–mei) |
+| B | Boerenkrokus ±25, krokus 'Cream Beauty' ±25, wilde narcis ±15 | Lila (feb–mrt), crèmegeel (feb–mrt), geel (mrt–apr) |
+| C | Boerenkrokus ±25, krokus 'Cream Beauty' ±25, Oosterse sterhyacint ±30, wilde narcis ±15 | Lila (feb–mrt), crèmegeel (feb–mrt), blauw (mrt–apr), geel (mrt–apr) |
+| D | Boerenkrokus ±15, krokus 'Cream Beauty' ±15, druifhyacint ±30 | Lila (feb–mrt), crèmegeel (feb–mrt), blauw (apr–mei) |
+| S | Wilde hyacint ±15 | Blauw (apr–mei) |
+
+Totaal ongeveer 295–300 bollen: boerenkrokus ±95, krokus 'Cream Beauty' ±65, sneeuwklokje ±30, kievitsbloem ±15–20, wilde narcis ±30, Oosterse sterhyacint ±30 en druifhyacint ±30, plus de sierui (B) ±10 en de wilde hyacint (S) ±15.
+
+Bronnen: [Ebben – boerenkrokus](https://www.ebben.nl/nl/treeebb/crtomass-crocus-tommasinianus/pdf), [Ebben – gele krokus](https://ebben.nl/nl/treeebb/crchrysa-crocus-chrysanthus/pdf), [Nijssen – 'Cream Beauty'](https://www.nijssenbulbs.com/crocus-voorjaarsbloeiend/460-13558-crocus-chrysanthus-cream-beauty-460.html), [WUR Bijenhouden – krokussen en sneeuwklokjes](https://library.wur.nl/ojs/index.php/bijenhouden/article/download/13803/13352/13710), [Stad en Groen – bloembollen](https://stad-en-groen.nl/upload/artikelen/sg120bloembollen.pdf), [Groei & Bloei – Bollen voor bijen](https://UDEN.GROEI.NL/fileadmin/Afdelingen/afdeling_uden/Allerlei/PDF/Bollen_voor_bijen.pdf), [Vroege Vogels – kievitsbloem](https://www.bnnvara.nl/vroegevogels/artikelen/hangend-klokje-van-de-wilde-kievitsbloem-nationale-bloem-verkiezing), [Max Vandaag – bolgewasjes](https://www.maxvandaag.nl/?p=24489), [BNNVARA – Oosterse sterhyacint](https://bnnvara.nl/community/fotos/planten/oosterse-sterhyacint/357779), [Plukkers – druifhyacint](https://plukkers.com/en/products/muscari-blauwe-druifjes-armeniacum-bio), [Landelijke Gilden – wilde narcis](https://landelijkegilden.be/media/4218/download).
+
+
 ## Wijnvaten
 
-Vastgelegd 29 november 2026. In de achtertuin staan vier wijnvaten, los van de zones. In de Sheet zijn het de plekken `wijnvat-1`, `wijnvat-2` en `hoge-wijnvaten`.
+In de achtertuin staan vier wijnvaten, los van de zones. In de Sheet zijn het de plekken `wijnvat-1`, `wijnvat-2` en `hoge-wijnvaten`.
 
 | Vat | Plant | Opmerking |
 |---|---|---|
@@ -234,6 +233,7 @@ Vastgelegd 29 november 2026. In de achtertuin staan vier wijnvaten, los van de z
 - **Water:** vaten en emmers drogen in de zon snel uit. Van april tot september water geven als de grond op 2 cm droog aanvoelt; munt wil vochtiger staan dan het Servisch klokje.
 - **Winter (november):** de emmers met bermzegge uit de hoge vaten halen en op een beschutte plek zetten (bermzegge is winterhard; bij voorkeur ingegraven of dicht tegen elkaar). De hoge vaten droog afdekken met een deksel of zeil. De halve vaten op potvoetjes of latjes zetten met de afvoergaten vrij, zodat er geen water in blijft staan en de bodem droog blijft; het hout gaat dan langer mee.
 - **Voorjaar (maart–april):** na het terugknippen de emmers terug in de hoge vaten.
+
 
 ## Alle planten — beschrijving & links
 
