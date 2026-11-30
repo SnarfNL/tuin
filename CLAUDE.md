@@ -20,7 +20,8 @@ Deze repo bevat de Tuinapp en de plannen van de tuinen: de achtertuin (`tuinplan
 - Wie kijkt: iedereen met de link mag alleen lezen. Bewerken mogen alleen de eigenaars.
 - Wijzigen: de app leest de Sheet rechtstreeks. Een nieuwe plant, plek, taak of andere naam is dus een wijziging in de Sheet, niet in de app.
 - Bewerken door Claude: via de Google Sheets-koppeling. Lees alleen het tabblad en bereik dat nodig is. Controleer daarna het tabblad *Controle* (totaal 0).
-- De plannen `tuinplan/tuinplan.md` en `moestuin/moestuinplan.md` blijven de uitleg en het ontwerp. Een besluit dat planten, plekken of taken raakt, gaat in dezelfde werksessie in de Sheet.
+- Het plan `tuinplan/tuinplan.md` blijft de uitleg en het ontwerp van de achtertuin. Een besluit dat planten, plekken of taken raakt, gaat in dezelfde werksessie in de Sheet.
+- Voor de moestuin is de Sheet leidend; `moestuin/moestuinplan.md` bevat alleen vaste gegevens en uitgangspunten en wordt alleen aangepast als die veranderen. Open punten van de moestuin zijn projecttaken.
 - `data/` is de stand van 24 november 2026 (schema 2) en wordt niet meer bijgewerkt. `scripts/bouw_data.py` is niet meer nodig.
 - `overdracht/wijzigingen.md` is niet meer nodig.
 
@@ -30,7 +31,8 @@ Deze repo bevat de Tuinapp en de plannen van de tuinen: de achtertuin (`tuinplan
 |---|---|---|
 | `tuinplan/tuinplan.md` | Plan van de achtertuin (bron van waarheid) | project Tuin |
 | `tuinplan/index.html`, `tuinplan/images/` | Interactieve weergave van het tuinplan, foto's | project Tuin |
-| `moestuin/moestuinplan.md` | Plan van de moestuin (bron van waarheid) | project Moestuin |
+| `moestuin/moestuinplan.md` | Vaste gegevens en uitgangspunten van de moestuin (de Sheet is leidend) | project Moestuin |
+| `moestuin/wijzigingen.md` | Geschiedenis van de moestuinbesluiten | project Moestuin |
 | `overdracht/tuin.md`, `overdracht/moestuin.md` | Overdracht van 24 november 2026 | Tuin en Moestuin |
 | `docs/projectcontext.md` | Context en besluiten van het tuinontwerp | project Tuin |
 | Google Sheet "Tuinapp" | Alle gegevens van de app | zie Regels 2 |

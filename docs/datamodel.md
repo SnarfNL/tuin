@@ -78,7 +78,8 @@ Bron van waarheid: de Google Sheet "Tuinapp". De app (`index.html`) leest en sch
 - `afhankelijk_van` en `bron`
 
 **Info**
-- `soort`, `id`, `titel`, `tekst`, `extra`: titel, thema's, tips en impressies (achtertuin) of open punten (moestuin).
+- `soort`, `id`, `titel`, `tekst`, `extra`: titel, thema's, tips en impressies. De moestuin gebruikt geen open punten in Info maar projecttaken.
+- `status`: leeg of `vervallen` (niet tonen).
 
 ## Wat de app schrijft
 

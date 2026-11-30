@@ -641,7 +641,7 @@ function schermMeer() {
   kop(`<div class="rij"><h1>Meer</h1></div>` + chips([...locs().map(l => ['info/' + l.id, 'Info ' + l.naam]), ['instellingen', 'Instellingen']], hier, 'ga', true));
   if (route[0] === 'instellingen') return schermInstellingen();
   return locs().filter(l => l.id === lid).map(l => {
-    const I = D.Info.filter(x => x.locatie === l.id), t = I.find(x => x.soort === 'titel') || {};
+    const I = D.Info.filter(x => x.locatie === l.id && x.status !== 'vervallen'), t = I.find(x => x.soort === 'titel') || {};
     const tips = {}; I.filter(x => x.soort === 'tip').forEach(x => (tips[x.id] = tips[x.id] || { titel: x.titel, emoji: x.extra, p: [] }).p.push(x.tekst));
     return `<div class="kaart" style="margin-top:8px"><h3>${esc(t.titel || l.naam)}</h3><div class="sub">${esc(t.tekst)}</div></div>
       ${I.filter(x => x.soort === 'impressie').length ? `<div class="fotos" style="margin-top:8px">${I.filter(x => x.soort === 'impressie').map(x => `<figure style="margin:0"><img src="${esc(x.extra)}" alt="" loading="lazy"><figcaption class="sub">${esc(x.titel)}</figcaption></figure>`).join('')}</div>` : ''}
