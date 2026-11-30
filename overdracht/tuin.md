@@ -1,5 +1,7 @@
 # Overdracht project Tuin → project Tuin app
 
+> **Let op (30 november 2026):** dit is de stand van 24 november 2026. Sindsdien is de Google Sheet "Tuinapp" de bron van waarheid en is `tuinplan/tuinplan.md` opgeschoond. De hoofdstukken *Alle planten*, *Jaarkalender*, *Onderhoudskalender*, de tips, de tabel *Planning & stappen* en *Open punten* staan niet meer in het plan: zie de Sheet (*Planten*, *Regels*, *Info*, *Projecttaken*). Het irrigatieplan staat in `tuinplan/irrigatie.md`, de geschiedenis in het besluitenlog in `docs/projectcontext.md`. De verwijzingen hieronder gelden voor het plan van 24 november (commit `674cb2a` en eerder).
+
 ## Stand
 
 - **Datum:** 24 november 2026.

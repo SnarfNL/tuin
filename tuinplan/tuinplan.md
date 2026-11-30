@@ -139,7 +139,7 @@ Vijf zones · Drie thema's · Vier seizoenen · Vogels & Bijen
 - **Bosaster:** 1–2 planten *Aster divaricatus* voor witte bloei in augustus–oktober. Ebben noemt hem geschikt voor halfschaduw en waardevol voor bijen en vlinders; Arjan Schepers noemt hem voor halfschaduw en schaduw.
 - **Wilde hyacint (najaar 2027):** bollen tussen de vaste planten, zonder mest; ±15.
 - **Grens met A en B:** zone S telt 10 soorten op 2–3 m², maar loopt over in zone A en B. Sommige planten komen daarom op de grens. Eigen inschatting: *Sarcococca*, *Helleborus niger* en *Pulmonaria* verdragen ook halfschaduw en passen daar het best.
-- **Nestkastjes:** 1–2 nestkastjes aan de schaduwmuur, bijvoorbeeld voor pimpelmezen. Ophangen in december–januari en elk jaar in oktober schoonmaken (zie *Vogel-tips*).
+- **Nestkastjes:** 1–2 nestkastjes aan de schaduwmuur, bijvoorbeeld voor pimpelmezen. Ophangen in december–januari en elk jaar in oktober schoonmaken (zie de vogel-tips in de Sheet, tabblad *Info*).
 
 ### Aantallen per soort (koopadvies)
 
