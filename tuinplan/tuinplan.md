@@ -163,9 +163,21 @@ Vijf zones · Drie thema's · Vier seizoenen · Vogels & Bijen
 - *Hydrangea petiolaris* en *Hedera*: klimplanten 30–40 cm van de muur; de eerste twee jaar goed water geven zodat ze aanslaan.
 - *Sarcococca* en *Helleborus niger*: bij het pad of de ingang, zodat de wintergeur te ruiken is.
 - **Bosaster:** 1–2 planten *Aster divaricatus* voor witte bloei in augustus–oktober. Ebben noemt hem geschikt voor halfschaduw en waardevol voor bijen en vlinders; Arjan Schepers noemt hem voor halfschaduw en schaduw.
-- **Wilde hyacint (najaar 2027):** bollen tussen de vaste planten, zonder mest; aantal nog te bepalen.
+- **Wilde hyacint (najaar 2027):** bollen tussen de vaste planten, zonder mest; ±15 (besloten 30 november 2026).
 - **Grens met A en B (30 november 2026):** zone S telt 10 soorten op 2–3 m², maar loopt over in zone A en B. Sommige planten komen daarom op de grens. Eigen inschatting: *Sarcococca*, *Helleborus niger* en *Pulmonaria* verdragen ook halfschaduw en passen daar het best.
 - **Nestkastjes (30 november 2026):** 1–2 nestkastjes aan de schaduwmuur, bijvoorbeeld voor pimpelmezen. Ophangen in december–januari en elk jaar in oktober schoonmaken (zie *Vogel-tips*).
+
+### Aantallen per soort (koopadvies, besloten 30 november 2026)
+
+Eigen schatting van Claude, ongeveer 4–6 vaste planten per m², met ruimte voor de bomen en het zaaisel; door de eigenaar akkoord bevonden. De aantallen staan ook in de Sheet (tabblad *Beplanting*, kolom *aantal*). Controleer de plantafstanden bij het uitzetten.
+
+| Zone | Aantallen |
+|---|---|
+| A (4,5 m²) | Heuchera 3, akelei 3, Astrantia 3, Geranium 'Rozanne' 2, vingerhoedskruid 3, leliegras 5, oosterse kerstroos 2 |
+| B (8 m²) | kamperfoelie 1, sterjasmijn 1, Geranium 'Rozanne' 3, kattenkruid 3, Rudbeckia 5, judaspenning 3, oosterse kerstroos 2, aster 'Purple Dome' 1, sierui ±10 (najaar 2027) |
+| C (8 m²) | Clematis 1, zonnehoed 5, kattenkruid 3, Rudbeckia 5, bergaster 3, steppesalie 5, hemelsleutel 3, liatris 3 |
+| D (4 m²) | lavendel 3, Knautia 2, ijzerhard 3, Anijsnetel 2, 'Little Bunny' 2; korenbloem en slangenkruid uit zaad |
+| S (2,5 m² en de grens met A en B) | klimhortensia 1, klimop 1, varen 2, Astilbe 2, sleutelbloem 3, bosaster 1; op de grens: kerstroos (*Helleborus niger*) 1, longkruid 2, *Sarcococca* 1; wilde hyacint ±15 (najaar 2027) |
 
 ### Bollen per zone (besloten 14 november 2026)
 
@@ -177,9 +189,9 @@ De aantallen zijn een eigen schatting van Claude, geen bronwaarde. De bloeikleur
 | B | Boerenkrokus ±25, krokus 'Cream Beauty' ±25, wilde narcis ±15 | Lila (feb–mrt), crèmegeel (feb–mrt), geel (mrt–apr) |
 | C | Boerenkrokus ±25, krokus 'Cream Beauty' ±25, Oosterse sterhyacint ±30, wilde narcis ±15 | Lila (feb–mrt), crèmegeel (feb–mrt), blauw (mrt–apr), geel (mrt–apr) |
 | D | Boerenkrokus ±15, krokus 'Cream Beauty' ±15, druifhyacint ±30 | Lila (feb–mrt), crèmegeel (feb–mrt), blauw (apr–mei) |
-| S | Wilde hyacint (aantal nog te bepalen; staat er nog niet) | Blauw (apr–mei) |
+| S | Wilde hyacint ±15 (besloten 30 november 2026) | Blauw (apr–mei) |
 
-Totaal ongeveer 295–300 bollen: boerenkrokus ±95, krokus 'Cream Beauty' ±65, sneeuwklokje ±30, kievitsbloem ±15–20, wilde narcis ±30, Oosterse sterhyacint ±30 en druifhyacint ±30, plus de sierui (B) en de wilde hyacint (S).
+Totaal ongeveer 295–300 bollen: boerenkrokus ±95, krokus 'Cream Beauty' ±65, sneeuwklokje ±30, kievitsbloem ±15–20, wilde narcis ±30, Oosterse sterhyacint ±30 en druifhyacint ±30, plus de sierui (B) ±10 en de wilde hyacint (S) ±15.
 
 Bronnen: [Ebben – boerenkrokus](https://www.ebben.nl/nl/treeebb/crtomass-crocus-tommasinianus/pdf), [Ebben – gele krokus](https://ebben.nl/nl/treeebb/crchrysa-crocus-chrysanthus/pdf), [Nijssen – 'Cream Beauty'](https://www.nijssenbulbs.com/crocus-voorjaarsbloeiend/460-13558-crocus-chrysanthus-cream-beauty-460.html), [WUR Bijenhouden – krokussen en sneeuwklokjes](https://library.wur.nl/ojs/index.php/bijenhouden/article/download/13803/13352/13710), [Stad en Groen – bloembollen](https://stad-en-groen.nl/upload/artikelen/sg120bloembollen.pdf), [Groei & Bloei – Bollen voor bijen](https://UDEN.GROEI.NL/fileadmin/Afdelingen/afdeling_uden/Allerlei/PDF/Bollen_voor_bijen.pdf), [Vroege Vogels – kievitsbloem](https://www.bnnvara.nl/vroegevogels/artikelen/hangend-klokje-van-de-wilde-kievitsbloem-nationale-bloem-verkiezing), [Max Vandaag – bolgewasjes](https://www.maxvandaag.nl/?p=24489), [BNNVARA – Oosterse sterhyacint](https://bnnvara.nl/community/fotos/planten/oosterse-sterhyacint/357779), [Plukkers – druifhyacint](https://plukkers.com/en/products/muscari-blauwe-druifjes-armeniacum-bio), [Landelijke Gilden – wilde narcis](https://landelijkegilden.be/media/4218/download).
 
@@ -662,7 +674,7 @@ Soorten die uit de definitieve plantenlijst zijn gevallen (besluit 19 oktober 20
 - Wijnvaten (29 november 2026): het klokje is *Campanula poscharskyana* (bevestigd); de soort munt is nog onbekend.
 - Fasering (besloten 30 november 2026): alles wordt in voorjaar 2027 geplant (klimplanten, vaste planten in alle zones, ook S, zone D zaaien, mulch). Verlichting volgt later.
 - Zone S (30 november 2026): loopt over in zone A en B; kies bij het planten welke soorten op de grens komen (zie zone S).
-- Aantallen per soort (koopadvies): voorstel staat klaar, nog te bevestigen.
+- Aantallen per soort (besloten 30 november 2026): koopadvies, zie *Aantallen per soort*; controleer de plantafstanden bij het uitzetten.
 - Vogels: kies de plek voor de drink- en badschaal en voor de nestkastjes.
 - De zones zijn uitgezet en de plantvakken zijn gevuld (24 november 2026). De oppervlaktes van 22 oktober 2026 (±27 m²) blijven het uitgangspunt voor mulch en water geven.
 - Verlichting (voorlopig geparkeerd): kies de armatuur (maatwerk of een kant-en-klare lantaarn zoals de Marlow, levering naar Nederland navragen), controleer de Ampoule-lampen en kies laagspanning of 230 V.
